@@ -1,4 +1,4 @@
-```Health Bar``` a blockhead's physical condition is displayed on its '''health bar'''.
+'''Health Bar''' a blockhead's physical condition is displayed on its health bar.
 
 == Where Located ==
 A health bar is displayed next to a blockhead's reference icon on the left side of the screen as the upper bar with a red heart on its left. It is also displayed in the menu for eating [[:Category:Food|food]] as well as on a blockhead's full status window.
