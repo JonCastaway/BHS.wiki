@@ -1,0 +1,109 @@
+Amethysts are uncommon but precious gemstone item that is used in crafting or for upgrading a [[portal]].
+[[File:Amythest_in_HD.png|thumb|Amethyst in HD]]
+[[File:Amythest_in_Classic.png|thumb|180x180px|Amethyst in Classic]]
+
+== Appearance ==
+Amethysts are purple, small and square in appearance, shaped similar to emeralds. They are distinctively radiant with a slight purple luminescence under the lack of direct sunlight.
+
+== Where Found ==
+Amethysts are naturally found in the cavernous networks and underground regions of the [[world]]. They are typically surrounded by hard rock, such as [[stone]]. Rarely but occasionally, they can be found underwater in a subterranean confined or perched aquifer. They may be purchased from a level 2 [[Trade Portal|trade portal]]. They can also be found in [[Golden Chest|golden chests]], received from [[Meditate|meditation]], or growing on a [[Gem Tree|gem tree]].
+
+== Crafting ==
+Five [[glass]] and ten amethysts can be used to craft an amethyst [[chandelier]] at a level 3 [[Craft Bench|craft bench]].
+{| class="fandom-table"
+!Location
+!Input Item 1
+!Input Item 2
+| rowspan="4" |=
+!Upgraded Output
+|-
+|
+|
+|[[File:Amythest_in_HD.png|175x175px]]
+|
+|-
+|Lvl. 3 Craft Bench
+|Glass
+|Amethyst
+|Amethyst Chandelier
+|-
+|Quantity
+|5
+|10
+|1
+|}
+Five amethysts and 20 time crystals can be used to craft an amethyst pickaxe at an amethyst portal.
+{| class="fandom-table"
+!Location
+!Input Item 1
+!Input Item 2
+| rowspan="4" |=
+!Upgraded Output
+|-
+|
+|[[File:Amythest_in_HD.png|175x175px]]
+|
+|
+|-
+|Lvl. 2 Portal
+|Amethyst
+|[[Time Crystal]]
+|Amethyst Pickaxe
+|-
+|Quantity
+|1
+|20
+|1
+|}
+
+== Portal Upgrades ==
+Amethysts are needed to upgrade a portal to an [[Portal|amethyst (level 2) portal]], allowing a blockhead to craft said [[Pickaxe|amethyst pickaxe]].
+{| class="fandom-table"
+!Location
+!Input Item 1
+!Input Item 2
+| rowspan="4" |=
+!Upgraded Output
+|-
+|
+|[[File:Amythest_in_HD.png|175x175px]]
+|
+|
+|-
+|Lvl. 1 Portal
+|Amethyst
+|[[Time Crystal]]
+|Amethyst Portal
+|-
+|Quantity
+|1
+|20
+|1
+|}
+They can also be used to upgrade a [[Trade Portal|trade portal]] to level 2, increasing the variety of items that can be bought and sold.
+{| class="fandom-table"
+!Location
+!Input Item 1
+!Input Item 2
+!Input Item 3
+| rowspan="4" |=
+!Upgraded Output
+|-
+|
+|[[File:Amythest_in_HD.png|175x175px]]
+|
+|
+|
+|-
+|Lvl. 1 Trade Portal
+|Amethyst
+|[[Gold Coin]]
+|[[Time Crystal]]
+|Lvl. 2 Trade Portal
+|-
+|Quantity
+|1
+|10
+|20
+|1
+|}
