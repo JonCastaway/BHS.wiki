@@ -1,0 +1,15 @@
+[[File:Character_Status_Window.png|thumb|200x200px|Health Bar]]
+A [[blockhead]]'s physical condition is displayed on its '''health bar'''.
+
+== Where Located ==
+A health bar is displayed next to a blockhead's reference icon on the left side of the screen as the upper bar with a red heart on its left. It is also displayed in the menu for eating [[:Category:Food|food]] as well as on a blockhead's full status window.
+
+== Decreasing ==
+A blockhead's health is reduced by physical injury (such as from [[Travel#Falling|falling]] or [[Dropbear|animal]] attack) or environmental issues including eating too many [[Chilli|chillies]], running out of [[Air Bar|air]], or becoming too [[Smoke|hot]] or cold.
+
+If a blockhead's health becomes empty, damage is now reflected on the [[Death Bar|death bar]]. When the death bar becomes empty, blockheads can die (starting in [[Game updates/20140402|version 1.5]]), but they can be regenerated at a [[portal]].
+
+== Increasing ==
+Making a blockhead eat something will usually restore its health as well as relieving [[Hunger Bar|hunger]].
+
+A blockhead immersed (but not completely submerged) in [[Water#Boiling|steaming water]] will receive a steady increase of health.
