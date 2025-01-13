@@ -1,0 +1,37 @@
+{{Stub}}
+A '''blockhead''' is the primary character that players control in ''The Blockheads''. These versatile avatars are responsible for various tasks and activities, ensuring the survival and advancement of the player's world.
+
+== Appearance ==
+Blockheads have a humanoid appearance with a distinctive cubic shape, fitting the game's visual style. They can be customised in terms of clothing and accessories, allowing for a unique look based on the player's preferences.
+
+== Abilities and Actions ==
+Blockheads are capable of performing a wide range of activities, including:
+* '''Mining:''' Extracting resources from the ground.
+* '''Crafting:''' Creating tools, items, and structures using gathered materials.
+* '''Building:''' Constructing various buildings and infrastructure.
+* '''Farming:''' Growing plants and breeding animals for food and resources.
+* '''Exploration:''' Navigating and discovering new areas within the game world.
+* '''Combat:''' Defending against hostile mobs and other threats.
+
+== Health and Needs ==
+A blockhead has several status bars that indicate its well-being:
+* '''Health Bar:''' Reflects physical health and is affected by injuries, extreme temperatures, and lack of air.
+* '''Hunger Bar:''' Indicates hunger levels and is replenished by consuming food.
+* '''Energy Bar:''' Shows energy levels, which are restored by sleeping or consuming certain items.
+* '''Happiness Bar:''' Represents overall happiness, influenced by the environment, food, and other factors.
+
+== Interactions ==
+Blockheads can interact with various elements within the game world, including:
+* '''Portals:''' Used for teleportation and summoning new blockheads.
+* '''Crafting Stations:''' Locations where blockheads can craft items and tools.
+* '''Plants and Animals:''' Sources of food, resources, and companionship.
+* '''Other Blockheads:''' Cooperation with additional blockheads can enhance productivity and efficiency.
+
+== Progression ==
+As players advance through the game, blockheads gain access to more advanced tools, resources, and abilities. This progression enables them to explore deeper, build more complex structures, and overcome greater challenges.
+
+== Customisation ==
+Players can personalise their blockheads with different outfits, hairstyles, and accessories, making each blockhead unique. Customization options are available through crafting or in-game purchases.
+
+== Conclusion ==
+Blockheads are the core of ''The Blockheads'' gameplay experience, serving as the player's hands and feet in the expansive world. Their diverse abilities and interactions make them essential for survival, exploration, and creativity.
