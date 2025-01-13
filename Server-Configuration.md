@@ -1,0 +1,3 @@
+These files are generated once The Blockheads Server application has been executed:
+
+......
