@@ -1,4 +1,4 @@
-{{Stub}} Eating '''food''' replenishes a blockhead's [[Health Bar|health]] and [[Hunger Bar|hunger]] bars. Main types of food include [[fruit]], [[Vegetable|vegetables]], and some [[Seed|seeds]]. Fruits and vegetables restore a medium amount of the hunger bar, while seeds restore very little. Meat, cooked and uncooked, as well as [[Dodo Stew|dodo stew]] and [[Fish Curry|fish curry]], restore a large portion of the hunger bar.
+{{Stub}} Eating '''food''' replenishes a [[blockhead]]'s [[Health Bar|health]] and [[Hunger Bar|hunger]] bars. Main types of food include [[fruit]], [[Vegetable|vegetables]], and some [[Seed|seeds]]. Fruits and vegetables restore a medium amount of the hunger bar, while seeds restore very little. Meat, cooked and uncooked, as well as [[Dodo Stew|dodo stew]] and [[Fish Curry|fish curry]], restore a large portion of the hunger bar.
 
 Here's a list of foods categorized by how much they fill the hunger bar:
 
