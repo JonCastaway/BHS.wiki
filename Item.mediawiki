@@ -1,0 +1,2018 @@
+{{See also|Block}} An '''item''' is an object that is stored in a [[blockhead]]'s [[inventory]] in [[The Blockheads]]. Some items appear naturally in the [[The Blockheads|game]] and others are [[Crafting|crafted]] by a blockhead at a [[Crafting Surface|crafting surface]].
+
+Items can be destroyed by dropping them on [[magma]] or dragging them out of the blockhead's inventory and waiting for them to disappear within a couple of in-game days. They should be placed where a blockhead is not likely to pass through in that time so they aren't automatically picked up again. Items such as [[Chest|chests]] and [[Safe|safes]] will not despawn if dropped in a [[Single Player|single-player]] [[world]], but may in a [[server]]. An object may also drop if it loses it's support, such as a [[Basic Torch|torch]] dropping in contact with [[water]].
+
+Some items are able to be [[Renewable Resource|generated]] by various methods such as [[farming]] or [[Meditate|meditating]]. Others are of [[Nonrenewable Resource|finite supply]] in a world, but each world is a rather large place, and with the addition of [[Portal Chest|portal chests]] in [[Game updates/20131010|version 1.4]], items may be brought in from other worlds as well. Most items
+
+can also be bought from a [[Trade Portal|trade portal]], which was introduced in [[Game updates/20140402|version 1.5]].
+{| class="wikitable sortable"
+! class="unsortable" |Icon
+! class="unsortable" |HD
+!Name
+!Type
+! class="unsortable" |Description
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Bluegemhd.jpg|thumb|120x120px]]
+|[[Amethyst]]
+|[[Gem]]
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|
+|[[Chandelier|Amethyst Chandelier]]
+|[[Light|Light Source]]
+|''Purple haze.''
+|-
+|[[File:Bluepickaxe.jpg|thumb|220x220px]]
+|[[File:Pickaxe_Amethyst_HD_Icon.png|25x25px]]
+|[[Pickaxe|Amethyst Pickaxe]]
+|[[Tool]]
+|''Get double from mining!''
+|-
+|[[File:Apple-0.png|thumb|160x160px]]
+|[[File:Apple_HD_Icon.png|25x25px]]
+|[[Apple]]
+|[[Food]] ([[Fruit]])
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Armor_Bench_1_HD_Icon.png|25x25px]]
+|[[Armor Bench]]
+|[[Crafting Surface]]
+|''Craft armor for protection.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Basalt_HD_Icon.png|25x25px]]
+|[[Basalt]]
+|[[Block]] (Crafting)
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Basalt_Column_HD_Icon.png|25x25px]]
+|[[Column|Basalt Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Basalt_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Basalt Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Torch.png|thumb|160x160px]]
+|[[File:Basic_Torch_HD_Icon.png|25x25px]]
+|[[Basic Torch]]
+|[[Light|Light Source]]
+|''Light your night.''
+|-
+|[[File:Basket.jpg|thumb|160x160px]]
+|[[File:Basket_HD_Icon.png|25x25px]]
+|[[Basket]]
+|[[Container]]
+|''Carry more stuff.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Black_Glass_HD_Icon.png|25x25px]]
+|[[Black Glass]]
+|[[Block]] (Crafting)
+|''For decoration.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Black_Glass_Column_HD_Icon.png|25x25px]]
+|[[Column|Black Glass Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Black_Glass_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Black Glass Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Black_Sand_HD_Icon.png|25x25px]]
+|[[Black Sand]]
+|[[Block]] (Crafting)
+|''Dark glass & magnets.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Black_Window_HD_Icon.png|25x25px]]
+|[[Black Window]]
+|Other
+|''A tinted look.''
+|-
+|That's no item!
+|[[File:Blockhead_HD_Icon.png|25x25px]]
+|[[Blockhead]]
+|Other
+|''Warp in up to 5 blockheads!''
+|-
+|[[File:Boat.jpg|thumb|160x160px]]
+|[[File:Boat_HD_Icon.png|25x25px]]
+|[[Boat]]
+|Other
+|''Sail the seas.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Brick_Column_HD_Icon.png|25x25px]]
+|[[Column|Brick Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Brick_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Brick Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Bronze_Block_HD_Icon.png|25x25px]]
+|[[Bronze Block]]
+|[[Block]] (Crafting)
+|''Hard to mine through.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Bronze_Column_HD_Icon.png|25x25px]]
+|[[Column|Bronze Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Bronze_ingot-0.png|thumb|160x160px]]
+|[[File:Bronze_Ingot_HD_Icon.png|25x25px]]
+|[[Bronze Ingot]]
+|[[Ingot]]
+|''Craft with bronze.''
+|-
+|[[File:Bronzemach.jpg|thumb|220x220px]]
+|[[File:Machete_Bronze_HD_Icon.png|25x25px]]
+|[[Machete|Bronze Machete]]
+|[[Tool]]
+|''Clear bush even faster.''
+|-
+|[[File:Bronze_Pickaxe.jpg|thumb|220x220px]]
+|[[File:Pickaxe_Bronze_HD_Icon.png|25x25px]]
+|[[Pickaxe|Bronze Pickaxe]]
+|[[Tool]]
+|''Mine faster than stone.''
+|-
+|[[File:Bronze_Stairs_Icon.png|25x25px]]
+|[[File:Bronze_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Bronze Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Bronze_Sword_big_image.jpg|thumb|220x220px]]
+|[[File:Sword_Bronze_HD_Icon.png|25x25px]]
+|[[Sword|Bronze Sword]]
+|[[Tool]] (Weapon)
+|''Dodo destroyer.''
+|-
+|[[File:Waterbucket.jpg|thumb|160x160px]]
+|[[File:Bucket_Of_Water_HD_Icon.png|25x25px]]
+|[[Bucket Of Water]]
+|Other
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Builder's_Bench_1_HD_Icon.png|25x25px]]
+|[[Builder's Bench]]
+|[[Crafting Surface]]
+|''Craft columns and stairs.''
+|-
+|[[File:Camera.jpg|thumb|160x160px]]
+|[[File:Camera_HD_Icon.png|25x25px]]
+|[[Camera]]
+|Other
+|''Take and share photos.''
+|-
+|[[File:Campfire-0.jpg|thumb|160x160px]]
+|[[File:Campfire_HD_Icon.png|25x25px]]
+|[[Campfire]]
+|[[Crafting Surface]]
+|''For crafting with fire.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Carbon_Black_HD_Icon.png|25x25px]]
+|[[Carbon Black]]
+|[[Pigment]]
+|''Darken your surrounds.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Carbon_Fiber_Block_HD_Icon.png|25x25px]]
+|[[Carbon Fiber Block]]
+|[[Block]] (Construction)
+|''As strong as titanium.''
+|-
+|[[File:Carbonfiberboots.jpg|thumb|160x160px]]
+|[[File:Carbon_Fiber_Boots_HD_Icon.png|25x25px]]
+|[[Carbon Fiber Boots]]
+|[[Armor]]
+|''Dark and strong.''
+|-
+|[[File:Carbon_fiber_chest_plate.jpg|thumb|160x160px]]
+|[[File:Carbon_Fiber_Chest_Plate_HD_Icon.png|25x25px]]
+|[[Carbon Fiber Chest Plate]]
+|[[Armor]]
+|''Dark and strong.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Carbon_Fiber_Column_HD_Icon.png|25x25px]]
+|[[Column|Carbon Fiber Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Carbon_fiber_helmet.jpg|thumb|160x160px]]
+|[[File:Carbon_Fiber_Helmet_HD_Icon.png|25x25px]]
+|[[Carbon Fiber Helmet]]
+|[[Armor]]
+|''Dark and strong.''
+|-
+|[[File:Carbon_fiber_legging.jpg|thumb|160x160px]]
+|[[File:Carbon_Fiber_Leggings_HD_Icon.png|25x25px]]
+|[[Carbon Fiber Leggings]]
+|[[Armor]]
+|''Dark and strong.''
+|-
+|[[File:Carbonfibersheet.jpg|thumb|160x160px]]
+|[[File:Carbon_Fiber_Sheet_HD_Icon.png|25x25px]]
+|[[Carbon Fiber Sheet]]
+|Other
+|''Great for wings.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Carbon_Fiber_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Carbon Fiber Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Carbonfiberwing.jpg|thumb|160x160px]]
+|[[File:Carbon_Fiber_Wing_HD_Icon.png|25x25px]]
+|[[Carbon Fiber Wing]]
+|Other
+|''Flight!''
+|-
+|[[File:Carbonfiber.jpg|thumb|160x160px]]
+|[[File:Carbon_Fibers_HD_Icon.png|25x25px]]
+|[[Carbon Fibers]]
+|Other
+|''Make into sheets with epoxy.''
+|-
+|[[File:Carrot.jpg|thumb|160x160px]]
+|[[File:Carrot_HD_Icon.png|25x25px]]
+|[[Carrot]]
+|[[Food]] ([[Vegetable]])
+|
+|-
+|[[File:Carrotonastick-0.png|thumb|160x160px]]
+|[[File:Carrot_On_A_Stick_HD_Icon.png|25x25px]]
+|[[Carrot On A Stick]]
+|Other
+|''Donkeys love carrots.''
+|-
+|[[File:Charcoal.jpg|thumb|160x160px]]
+|[[File:Charcoal_HD_Icon.png|25x25px]]
+|[[Charcoal]]
+|Other
+|''For furnaces.''
+|-
+|[[File:Cherry.jpg|thumb|160x160px]]
+|[[File:Cherry_HD_Icon.png|25x25px]]
+|[[Cherry]]
+|[[Food]] ([[Fruit]])
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Chest_HD_Icon.png|25x25px]]
+|[[Chest]]
+|[[Container]]
+|''Store things.''
+|-
+|[[File:Download_(1)-0.jpg|thumb|160x160px]]
+|[[File:Chilli_HD_Icon.png|25x25px]]
+|[[Chilli]]
+|[[Food]] ([[Vegetable]])
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Clay_HD_Icon.png|25x25px]]
+|[[Clay]]
+|Other
+|''For pottery.''
+|-
+|[[File:Coal.png|thumb|75x75px]]
+|[[File:Coal_HD_Icon.png|25x25px]]
+|[[Coal]]
+|[[Ore]]
+|''No coal? No problem!''
+|-
+|[[File:Coconut.jpg|thumb|160x160px]]
+|[[File:Coconut_HD_Icon.png|25x25px]]
+|[[Coconut]]
+|[[Food]] ([[Fruit]])
+|
+|-
+|[[File:Download_(4).jpg|thumb|160x160px]]
+|[[File:Coffee_HD_Icon.png|25x25px]]
+|[[Coffee]]
+|[[Food]]
+|''Sleep is for the weak.''
+|-
+|[[File:Coffeecherry.png|thumb|160x160px]]
+|[[File:Coffee_Cherry_HD_Icon.png|25x25px]]
+|[[Coffee Cherry]]
+|[[Food]] ([[Fruit]])
+|
+|-
+|[[File:Compost.jpg|thumb|160x160px]]
+|[[File:Compost_HD_Icon.png|25x25px]]
+|[[Compost]]
+|[[Block]] (Construction)
+|''Plants & trees grow better.''
+|-
+|[[File:Compostbin.jpg|thumb|160x160px]]
+|[[File:Compost_Bin_HD_Icon.png|25x25px]]
+|[[Compost Bin]]
+|[[Crafting Surface]]
+|''Make compost.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Cooked_Dodo_Meat_HD_Icon.png|25x25px]]
+|[[Dodo Meat|Cooked Dodo Meat]]
+|[[Food]]
+|''A more satisfying meal.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Cooked_Fish_HD_Icon.png|25x25px]]
+|[[Fish (food)|Cooked Fish]]
+|[[Food]]
+|''Tastier cooked.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Copper_Block_HD_Icon.png|25x25px]]
+|[[Copper Block]]
+|[[Block]] (Crafting)
+|''Rustic charm.''
+|-
+|[[File:Copperblue.jpg|thumb|160x160px]]
+|[[File:Copper_Blue_HD_Icon.png|25x25px]]
+|[[Copper Blue]]
+|[[Pigment]]
+|''A cheerful blue.''
+|-
+|[[File:Copperboiler.jpg|thumb|160x160px]]
+|[[File:Copper_Boiler_HD_Icon.png|25x25px]]
+|[[Copper Boiler]]
+|[[:Category:Electric|Electric]]
+|''For the steam engine.''
+|-
+|[[File:Copper_bow.png|thumb|160x160px]]
+|[[File:Copper_Bow_&_Arrows_HD_Icon.png|25x25px]]
+|[[Copper Bow & Arrows]]
+|[[Tool]] (Weapon)
+|''Ranged weapon.''
+|-
+|[[File:Coppercoin.jpg|thumb|160x160px]]
+|[[File:Copper_Coin_HD_Icon.png|25x25px]]
+|[[Copper Coin]]
+|[[Currency]]
+|''For trading.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Copper_Column_HD_Icon.png|25x25px]]
+|[[Column|Copper Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Copper_ingot.jpg|thumb|160x160px]]
+|[[File:Copper_Ingot_HD_Icon.png|25x25px]]
+|[[Copper Ingot]]
+|[[Ingot]]
+|''Craft with copper.''
+|-
+|[[File:Copper_ore.jpg|thumb|160x160px]]
+|[[File:Copper_Ore_HD_Icon.png|25x25px]]
+|[[Copper Ore]]
+|[[Ore]]
+|''Warp in some copper.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Copper_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Copper Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Copper_Wire_HD_Icon.png|25x25px]]
+|[[Copper Wire]]
+|[[:Category:Electric|Electric]]
+|''Transmits electrical current.''
+|-
+|[[File:Corn.jpg|thumb|160x160px]]
+|[[File:Corn_HD_Icon.png|25x25px]]
+|[[Corn]]
+|[[Food]] ([[Vegetable]])
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Craft_Bench_1_HD_Icon.png|25x25px]]
+|[[Craft Bench]]
+|[[Crafting Surface]]
+|''Craft baskets and more.''
+|-
+|[[File:Crowbar.jpg|thumb|160x160px]]
+|[[File:Crowbar_HD_Icon.png|25x25px]]
+|[[Crowbar]]
+|[[Tool]]
+|''Easily remove rail.''
+|-
+|[[File:Crushed_limestone.jpg|thumb|160x160px]]
+|[[File:Crushed_Limestone_HD_Icon.png|25x25px]]
+|[[Crushed Limestone]]
+|Other
+|''Used to make pig iron.''
+|-
+|[[File:Download_(10).jpg|thumb|160x160px]]
+|[[File:Cup_HD_Icon.png|25x25px]]
+|[[Cup]]
+|Other
+|''For hot drinks.''
+|-
+|[[File:Diamond.jpg|thumb|115x115px]]
+|[[File:Diamond_HD_Icon.png|25x25px]]
+|[[Diamond]]
+|[[Gem]]
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Diamond_Chandelier_HD_Icon.png|25x25px]]
+|[[Chandelier|Diamond Chandelier]]
+|[[Light|Light Source]]
+|''The pinnacle of light.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Pickaxe_Diamond_HD_Icon.png|25x25px]]
+|[[Pickaxe|Diamond Pickaxe]]
+|[[Tool]]
+|''Get 6x from mining!''
+|-
+|[[File:Dirt-0.jpg|thumb|160x160px]]
+|[[File:Dirt_HD_Icon.png|25x25px]]
+|[[Dirt]]
+|[[Block]] (Crafting)
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Display_Cabinet_HD_Icon.png|25x25px]]
+|[[Display Cabinet]]
+|[[Container]]
+|''Display things securely.''
+|-
+|[[File:Dodoegg.jpg|thumb|160x160px]]
+|[[File:Dodo_Egg_HD_Icon.png|25x25px]]
+|[[Dodo Egg]]
+|[[Food]]
+|
+|-
+|[[File:Feather.jpg|thumb|160x160px]]
+|[[File:Dodo_Feather_HD_Icon.png|25x25px]]
+|[[Dodo Feather]]
+|Other
+|
+|-
+|[[File:Dodostew.jpg|thumb|160x160px]]
+|[[File:Dodo_Stew_HD_Icon.png|25x25px]]
+|[[Dodo Stew]]
+|[[Food]]
+|''A cause for extinction.''
+|-
+|thats-not-an-item.jpg
+|thats-not-an-item-hd.jpg
+|[[Double-Time]]
+|Other
+|''Permanently doubles craft speed andhalves rush cost for all worlds.''
+|-
+|[[File:Dyebench.jpg|thumb|160x160px]]
+|[[File:Dye_Bench_HD_Icon.png|25x25px]]
+|[[Dye Bench]]
+|[[Crafting Surface]]
+|''Dye clothes.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Fur_Boots_Dyed_HD_Icon.png|25x25px]]
+|[[Fur Boots|Dyed Fur Boots]]
+|[[Clothing]]
+|''Walk fast in snow.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Fur_Coat_Dyed_HD_Icon.png|25x25px]]
+|[[Fur Coat|Dyed Fur Coat]]
+|[[Clothing]]
+|''Warms you up.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Golden_Bed_Dyed_HD_Icon.png|25x25px]]
+|[[Golden Bed|Dyed Golden Bed]]
+|Bed
+|''Be rested in no time.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Leather_Boots_Dyed_HD_Icon.png|25x25px]]
+|[[Leather Boots|Dyed Leather Boots]]
+|[[Clothing]]
+|''Run faster.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Leather_Jacket_Dyed_HD_Icon.png|25x25px]]
+|[[Leather Jacket|Dyed Leather Jacket]]
+|[[Clothing]]
+|''Keeps you dry in rain.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Leather_Pants_Dyed_HD_Icon.png|25x25px]]
+|[[Leather Pants|Dyed Leather Pants]]
+|[[Clothing]]
+|''Pants upgrade.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Linen_Brimmed_Hat_Dyed_HD_Icon.png|25x25px]]
+|[[Linen Brimmed Hat|Dyed Linen Brimmed Hat]]
+|[[Clothing]]
+|''Shade from the sun.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Linen_Cap_Dyed_HD_Icon.png|25x25px]]
+|[[Linen Cap|Dyed Linen Cap]]
+|[[Clothing]]
+|''Styley.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Linen_Pants_Dyed_HD_Icon.png|25x25px]]
+|[[Linen Pants|Dyed Linen Pants]]
+|[[Clothing]]
+|''Protect your legs.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Linen_Shirt_Dyed_HD_Icon.png|25x25px]]
+|[[Linen Shirt|Dyed Linen Shirt]]
+|[[Clothing]]
+|''Hide from sun or snow.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Soft_Bed_Dyed_HD_Icon.png|25x25px]]
+|[[Soft Bed|Dyed Soft Bed]]
+|Bed
+|''For a better night's sleep.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Easel_HD_Icon.png|25x25px]]
+|[[Easel]]
+|[[Crafting Surface]]
+|''Paint works of art.''
+|-
+|[[File:Electricthing.jpg|thumb|160x160px]]
+|[[File:Electric_Elevator_Motor_HD_Icon.png|25x25px]]
+|[[Electric Elevator Motor]]
+|[[:Category:Electric|Electric]]
+|''Place above or below shaft.''
+|-
+|[[File:Electricfurnace.jpg|thumb|154x154px]]
+|[[File:Electric_Furnace_HD_Icon.png|25x25px]]
+|[[Electric Furnace]]
+|[[Crafting Surface]]
+|''Better furnace, craft silicon.''
+|-
+|[[File:Electrickiln.jpg|thumb|153x153px]]
+|[[File:Electric_Kiln_HD_Icon.png|25x25px]]
+|[[Electric Kiln]]
+|[[Crafting Surface]]
+|''A better faster kiln.''
+|-
+|[[File:Electricmetalworkbench.jpg|thumb|154x154px]]
+|[[File:Electric_Metalwork_Bench_HD_Icon.png|25x25px]]
+|[[Electric Metalwork Bench]]
+|[[Crafting Surface]]
+|''Cutting edge.''
+|-
+|[[File:Electricmotor.jpg|thumb|160x160px]]
+|[[File:Electric_Motor_HD_Icon.png|25x25px]]
+|[[Electric Motor]]
+|[[:Category:Electric|Electric]]
+|''Electricity driven motion.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Electric_Press_HD_Icon.png|25x25px]]
+|[[Electric Press]]
+|[[Crafting Surface]]
+|''Faster, and crushes stone.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Electric_Sluice_HD_Icon.png|25x25px]]
+|[[Electric Sluice]]
+|[[Crafting Surface]]
+|''Find ores in gravel.''
+|-
+|[[File:Electricstove.png|thumb|153x153px]]
+|[[File:Electric_Stove_HD_Icon.png|25x25px]]
+|[[Electric Stove]]
+|[[Crafting Surface]]
+|''Cook up a storm.''
+|-
+|[[File:Shaft.jpg|thumb|160x160px]]
+|[[File:Elevator_Shaft_HD_Icon.png|25x25px]]
+|[[Elevator Shaft]]
+|[[:Category:Electric|Electric]]
+|''Speed up and down.''
+|-
+|[[File:Ember.jpg|thumb|220x220px]]
+|[[File:Ember_HD_Icon.png|25x25px]]
+|[[Ember]]
+|Other
+|''Be careful, now.''
+|-
+|[[File:Emerald.jpg|thumb|220x220px]]
+|[[File:Emerald_HD_Icon.png|25x25px]]
+|[[Emerald]]
+|[[Gem]]
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Emerald_Chandelier_HD_Icon.png|25x25px]]
+|[[Chandelier|Emerald Chandelier]]
+|[[Light|Light Source]]
+|''For your green room.''
+|-
+|[[File:Emeraldgreen.jpg|thumb|160x160px]]
+|[[File:Emerald_Green_HD_Icon.png|25x25px]]
+|[[Emerald Green]]
+|[[Pigment]]
+|''An intense green.''
+|-
+|[[File:Emerald_Pickaxe.jpg|thumb|220x220px]]
+|[[File:Pickaxe_Emerald_HD_Icon.png|25x25px]]
+|[[Pickaxe|Emerald Pickaxe]]
+|[[Tool]]
+|''Get 4x from mining!''
+|-
+|[[File:Epoxy.jpg|thumb|160x160px]]
+|[[File:Epoxy_HD_Icon.png|25x25px]]
+|[[Epoxy]]
+|Other
+|''A hard resin.''
+|-
+|[[File:Bucketwithafish.jpg|thumb|160x160px]]
+|[[File:Fish_Bucket_HD_Icon.png|25x25px]]
+|[[Fish Bucket]]
+|Other
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Fish_Curry_HD_Icon.png|25x25px]]
+|[[Fish Curry]]
+|[[Food]]
+|''Spiced fishy goodness.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Fishing_Rod_HD_Icon.png|25x25px]]
+|[[Fishing Rod]]
+|Other
+|''Catch fish with ease.''
+|-
+|[[File:Flax.jpg|thumb|160x160px]]
+|[[File:Flax_HD_Icon.png|25x25px]]
+|[[Flax]]
+|Other
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Flax_Seed_HD_Icon.png|25x25px]]
+|[[Flax Seed]]
+|[[Food]] ([[Seed]])
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Flint_HD_Icon.png|25x25px]]
+|[[Flint]]
+|Other
+|
+|-
+|[[File:Flintaxe.png|thumb|160x160px]]
+|[[File:Flint_Axe_HD_Icon.png|25x25px]]
+|[[Axe|Flint Axe]]
+|[[Tool]]
+|''Chop down trees.''
+|-
+|[[File:Flintmach.png|thumb|160x160px]]
+|[[File:Flint_Machete_HD_Icon.png|25x25px]]
+|[[Machete|Flint Machete]]
+|[[Tool]]
+|''For plants and branches.''
+|-
+|[[File:Flintpickaxe.jpg|thumb|220x220px]]
+|[[File:Flint_Pickaxe_HD_Icon.png|25x25px]]
+|[[Pickaxe|Flint Pickaxe]]
+|[[Tool]]
+|''Mine rock and ore.''
+|-
+|[[File:Flintspade.jpg|thumb|221x221px]]
+|[[File:Flint_Spade_HD_Icon.png|25x25px]]
+|[[Spade|Flint Spade]]
+|[[Tool]]
+|''Dig faster.''
+|-
+|[[File:Flintspear.png|thumb|160x160px]]
+|[[File:Flint_Spear_HD_Icon.png|25x25px]]
+|[[Flint Spear]]
+|[[Tool]] (Weapon)
+|''Feeling stabby?''
+|-
+|[[File:Flywheel.jpg|thumb|160x160px]]
+|[[File:Flywheel_HD_Icon.png|25x25px]]
+|[[Flywheel]]
+|[[:Category:Electric|Electric]]
+|''Stores electricity.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Freight_Car_HD_Icon.png|25x25px]]
+|[[Freight Car]]
+|[[:Category:Rail|Rail]]
+|''Transport items via rail.''
+|-
+|[[File:Fuel.jpg|thumb|160x160px]]
+|[[File:Fuel_HD_Icon.png|25x25px]]
+|[[Fuel]]
+|Other
+|''For jetpacks!''
+|-
+|[[File:Fur.jpg|thumb|160x160px]]
+|[[File:Fur_HD_Icon.png|25x25px]]
+|[[Fur]]
+|Other
+|
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Fur_Boots_HD_Icon.png|25x25px]]
+|[[Fur Boots]]
+|[[Clothing]]
+|''Walk fast in snow.''
+|-
+|[[File:Furcoat.jpg|thumb|160x160px]]
+|[[File:Fur_Coat_HD_Icon.png|25x25px]]
+|[[Fur Coat]]
+|[[Clothing]]
+|''Warms you up.''
+|-
+|[[File:Tba.png|thumb|220x220px]]
+|[[File:Furnace_1_HD_Icon.png|25x25px]]
+|[[Furnace]]
+|[[Crafting Surface]]
+|''Ingots!''
+|-
+|[[File:Glass_Icon.png|25x25px]]
+|[[File:Glass_HD_Icon.png|25x25px]]
+|[[Glass]]
+|[[Block]] (Crafting)
+|''For windows and cameras.''
+|-
+|[[File:Glass_Column_Icon.png|25x25px]]
+|[[File:Glass_Column_HD_Icon.png|25x25px]]
+|[[Column|Glass Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Glass_Stairs_Icon.png|25x25px]]
+|[[File:Glass_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Glass Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Gold_Block_Icon.png|25x25px]]
+|[[File:Gold_Block_HD_Icon.png|25x25px]]
+|[[Gold Block]]
+|[[Block]] (Crafting)
+|''For that golden palace.''
+|-
+|[[File:Gold_Bow_&_Poison_Arrows_Icon.png|25x25px]]
+|[[File:Gold_Bow_&_Poison_Arrows_HD_Icon.png|25x25px]]
+|[[Gold Bow & Poison Arrows]]
+|[[Tool]] (Weapon)
+|''Damaging ranged weapon.''
+|-
+|[[File:Gold_Coin_Icon.png|25x25px]]
+|[[File:Gold_Coin_HD_Icon.png|25x25px]]
+|[[Gold Coin]]
+|[[Currency]]
+|''For trading.''
+|-
+|[[File:Gold_Column_Icon.png|25x25px]]
+|[[File:Gold_Column_HD_Icon.png|25x25px]]
+|[[Column|Gold Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Gold_Ingot_Icon.png|25x25px]]
+|[[File:Gold_Ingot_HD_Icon.png|25x25px]]
+|[[Gold Ingot]]
+|[[Ingot]]
+|''Bling!''
+|-
+|[[File:Gold_Nugget_Icon.png|25x25px]]
+|[[File:Gold_Nugget_HD_Icon.png|25x25px]]
+|[[Gold Nugget]]
+|[[Ore]]
+|''No need to dig too deep.''
+|-
+|[[File:Pickaxe_Gold_Icon.png|25x25px]]
+|[[File:Pickaxe_Gold_HD_Icon.png|25x25px]]
+|[[Pickaxe|Gold Pickaxe]]
+|[[Tool]]
+|''Mine for bonus items.''
+|-
+|[[File:Spade_Gold_Icon.png|25x25px]]
+|[[File:Spade_Gold_HD_Icon.png|25x25px]]
+|[[Spade|Gold Spade]]
+|[[Tool]]
+|''Dig for bonus items.''
+|-
+|[[File:Gold_Stairs_Icon.png|25x25px]]
+|[[File:Gold_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Gold Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Golden_Bed_Icon.png|25x25px]]
+|[[File:Golden_Bed_HD_Icon.png|25x25px]]
+|[[Golden Bed]]
+|Bed
+|''Be rested in no time.''
+|-
+|[[File:Golden_Chest_Icon.png|25x25px]]
+|[[File:Golden_Chest_HD_Icon.png|25x25px]]
+|[[Golden Chest]]
+|[[Container]]
+|
+|-
+|[[File:Gravel_Icon.png|25x25px]]
+|[[File:Gravel_HD_Icon.png|25x25px]]
+|[[Gravel]]
+|[[Block]] (Crafting)
+|''Can be sluiced for ores.''
+|-
+|[[File:Green_Coffee_Bean_Icon.png|25x25px]]
+|[[File:Green_Coffee_Bean_HD_Icon.png|25x25px]]
+|[[Green Coffee Bean]]
+|Other
+|''Roast to make coffee.''
+|-
+|[[File:Ice_Icon.png|25x25px]]
+|[[File:Ice_HD_Icon.png|25x25px]]
+|[[Ice]]
+|[[Block]] (Crafting)
+|
+|-
+|[[File:Ice_Armor_Leggings_Icon.png|25x25px]]
+|[[File:Ice_Armor_Leggings_HD_Icon.png|25x25px]]
+|[[Ice Armor Leggings]]
+|[[Armor]]
+|
+|-
+|[[File:Ice_Boots_Icon.png|25x25px]]
+|[[File:Ice_Boots_HD_Icon.png|25x25px]]
+|[[Ice Boots]]
+|[[Armor]]
+|
+|-
+|[[File:Ice_Chest_Plate_Icon.png|25x25px]]
+|[[File:Ice_Chest_Plate_HD_Icon.png|25x25px]]
+|[[Ice Chest Plate]]
+|[[Armor]]
+|
+|-
+|[[File:Ice_Column_Icon.png|25x25px]]
+|[[File:Ice_Column_HD_Icon.png|25x25px]]
+|[[Column|Ice Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Ice_Helmet_Icon.png|25x25px]]
+|[[File:Ice_Helmet_HD_Icon.png|25x25px]]
+|[[Ice Helmet]]
+|[[Armor]]
+|
+|-
+|[[File:Ice_Stairs_Icon.png|25x25px]]
+|[[File:Ice_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Ice Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Ice_Torch_Icon.png|25x25px]]
+|[[File:Ice_Torch_HD_Icon.png|25x25px]]
+|[[Ice Torch]]
+|[[Light|Light Source]]
+|
+|-
+|[[File:Indian_Yellow_Icon.png|25x25px]]
+|[[File:Indian_Yellow_HD_Icon.png|25x25px]]
+|[[Indian Yellow]]
+|[[Pigment]]
+|''Mood brightener.''
+|-
+|[[File:Iron_Armor_Leggings_Icon.png|25x25px]]
+|[[File:Iron_Armor_Leggings_HD_Icon.png|25x25px]]
+|[[Iron Armor Leggings]]
+|[[Armor]]
+|''Highly defensive pants.''
+|-
+|[[File:Axe_Iron_Icon.png|25x25px]]
+|[[File:Axe_Iron_HD_Icon.png|25x25px]]
+|[[Axe|Iron Axe]]
+|[[Tool]]
+|''Tree? What tree?''
+|-
+|[[File:Iron_Block_Icon.png|25x25px]]
+|[[File:Iron_Block_HD_Icon.png|25x25px]]
+|[[Iron Block]]
+|[[Block]] (Crafting)
+|''Harder to mine through.''
+|-
+|[[File:Iron_Boots_Icon.png|25x25px]]
+|[[File:Iron_Boots_HD_Icon.png|25x25px]]
+|[[Iron Boots]]
+|[[Armor]]
+|''Stomp with conviction.''
+|-
+|[[File:Iron_Chest_Plate_Icon.png|25x25px]]
+|[[File:Iron_Chest_Plate_HD_Icon.png|25x25px]]
+|[[Iron Chest Plate]]
+|[[Armor]]
+|''Fit for a knight.''
+|-
+|[[File:Iron_Column_Icon.png|25x25px]]
+|[[File:Iron_Column_HD_Icon.png|25x25px]]
+|[[Column|Iron Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Iron_Door_Icon.png|25x25px]]
+|[[File:Iron_Door_HD_Icon.png|25x25px]]
+|[[Iron Door]]
+|[[Block]] (Construction)
+|''Keep other players out.''
+|-
+|[[File:Iron_Helmet_Icon.png|25x25px]]
+|[[File:Iron_Helmet_HD_Icon.png|25x25px]]
+|[[Iron Helmet]]
+|[[Armor]]
+|''Sword resistant.''
+|-
+|[[File:Iron_Ingot_Icon.png|25x25px]]
+|[[File:Iron_Ingot_HD_Icon.png|25x25px]]
+|[[Iron Ingot]]
+|[[Ingot]]
+|''Craft with iron.''
+|-
+|[[File:Machete_Iron_Icon.png|25x25px]]
+|[[File:Machete_Iron_HD_Icon.png|25x25px]]
+|[[Machete|Iron Machete]]
+|[[Tool]]
+|''Plant matter splatter.''
+|-
+|[[File:Iron_Ore_Icon.png|25x25px]]
+|[[File:Iron_Ore_HD_Icon.png|25x25px]]
+|[[Iron Ore]]
+|[[Ore]]
+|''Iron without the mess.''
+|-
+|[[File:Pickaxe_Iron_Icon.png|25x25px]]
+|[[File:Pickaxe_Iron_HD_Icon.png|25x25px]]
+|[[Pickaxe|Iron Pickaxe]]
+|[[Tool]]
+|''Mine better, faster.''
+|-
+|[[File:Iron_Pot_Icon.png|25x25px]]
+|[[File:Iron_Pot_HD_Icon.png|25x25px]]
+|[[Iron Pot]]
+|Other
+|''For stove cooking.''
+|-
+|[[File:Iron_Stairs_Icon.png|25x25px]]
+|[[File:Iron_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Iron Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Sword_Iron_Icon.png|25x25px]]
+|[[File:Sword_Iron_HD_Icon.png|25x25px]]
+|[[Sword|Iron Sword]]
+|[[Tool]] (Weapon)
+|''A sharper sword.''
+|-
+|[[File:Iron_Trapdoor_Icon.png|25x25px]]
+|[[File:Iron_Trapdoor_HD_Icon.png|25x25px]]
+|[[Iron Trapdoor]]
+|[[Block]] (Construction)
+|''Keep other players out.''
+|-
+|[[File:Jet_Engine_Icon.png|25x25px]]
+|[[File:Jet_Engine_HD_Icon.png|25x25px]]
+|[[Jet Engine]]
+|Other
+|''Really blows.''
+|-
+|[[File:Jetpack_Icon.png|25x25px]]
+|[[File:Jetpack_HD_Icon.png|25x25px]]
+|[[Jetpack]]
+|[[Clothing]]
+|''Soar the skies.''
+|-
+|[[File:Jetpack_Chassis_Icon.png|25x25px]]
+|[[File:Jetpack_Chassis_HD_Icon.png|25x25px]]
+|[[Jetpack Chassis]]
+|Other
+|''Nearly there.''
+|-
+|[[File:Kelp_Icon.png|25x25px]]
+|[[File:Kelp_HD_Icon.png|25x25px]]
+|[[Kelp]]
+|[[Food]]
+|
+|-
+|[[File:Kiln_Icon.png|25x25px]]
+|[[File:Kiln_HD_Icon.png|25x25px]]
+|[[Kiln]]
+|[[Crafting Surface]]
+|''Charcoal and pottery.''
+|-
+|[[File:Ladder_Icon.png|25x25px]]
+|[[File:Ladder_HD_Icon.png|25x25px]]
+|[[Ladder]]
+|Other
+|''Climb faster.''
+|-
+|[[File:Lapis_Lazuli_Icon.png|25x25px]]
+|[[File:Lapis_Lazuli_HD_Icon.png|25x25px]]
+|[[Lapis Lazuli]]
+|[[Block]] (Crafting)
+|
+|-
+|[[File:Lapis_Lazuli_Column_Icon.png|25x25px]]
+|[[File:Lapis_Lazuli_Column_HD_Icon.png|25x25px]]
+|[[Column|Lapis Lazuli Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Lapis_Lazuli_Stairs_Icon.png|25x25px]]
+|[[File:Lapis_Lazuli_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Lapis Lazuli Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Large_Landscape_Painting_Icon.png|25x25px]]
+|[[File:Large_Landscape_Painting_HD_Icon.png|25x25px]]
+|[[Painting|Large Landscape Painting]]
+|[[Painting]]
+|''Decorate your home.''
+|-
+|[[File:Large_Portrait_Painting_Icon.png|25x25px]]
+|[[File:Large_Portrait_Painting_HD_Icon.png|25x25px]]
+|[[Painting|Large Portrait Painting]]
+|[[Painting]]
+|''Decorate your home.''
+|-
+|[[File:Large_Square_Painting_Icon.png|25x25px]]
+|[[File:Large_Square_Painting_HD_Icon.png|25x25px]]
+|[[Painting|Large Square Painting]]
+|[[Painting]]
+|''Decorate your home.''
+|-
+|[[File:Leather_Icon.png|25x25px]]
+|[[File:Leather_HD_Icon.png|25x25px]]
+|[[Leather]]
+|Other
+|
+|-
+|[[File:Leather_Boots_Icon.png|25x25px]]
+|[[File:Leather_Boots_HD_Icon.png|25x25px]]
+|[[Leather Boots]]
+|[[Clothing]]
+|''Run faster.''
+|-
+|[[File:Leather_Jacket_Icon.png|25x25px]]
+|[[File:Leather_Jacket_HD_Icon.png|25x25px]]
+|[[Leather Jacket]]
+|[[Clothing]]
+|''Keeps you dry in rain.''
+|-
+|[[File:Leather_Pants_Icon.png|25x25px]]
+|[[File:Leather_Pants_HD_Icon.png|25x25px]]
+|[[Leather Pants]]
+|[[Clothing]]
+|''Pants upgrade.''
+|-
+|[[File:Lime_Icon.png|25x25px]]
+|[[File:Lime_HD_Icon.png|25x25px]]
+|[[Lime]]
+|[[Food]] ([[Fruit]])
+|
+|-
+|[[File:Limestone_Icon.png|25x25px]]
+|[[File:Limestone_HD_Icon.png|25x25px]]
+|[[Limestone]]
+|[[Block]] (Crafting)
+|
+|-
+|[[File:Limestone_Column_Icon.png|25x25px]]
+|[[File:Limestone_Column_HD_Icon.png|25x25px]]
+|[[Column|Limestone Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Limestone_Stairs_Icon.png|25x25px]]
+|[[File:Limestone_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Limestone Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Linen_Icon.png|25x25px]]
+|[[File:Linen_HD_Icon.png|25x25px]]
+|[[Linen]]
+|Other
+|''For clothing.''
+|-
+|[[File:Linen_Brimmed_Hat_Icon.png|25x25px]]
+|[[File:Linen_Brimmed_Hat_HD_Icon.png|25x25px]]
+|[[Linen Brimmed Hat]]
+|[[Clothing]]
+|''Shade from the sun.''
+|-
+|[[File:Linen_Cap_Icon.png|25x25px]]
+|[[File:Linen_Cap_HD_Icon.png|25x25px]]
+|[[Linen Cap]]
+|[[Clothing]]
+|''Styley.''
+|-
+|[[File:Linen_Pants_Icon.png|25x25px]]
+|[[File:Linen_Pants_HD_Icon.png|25x25px]]
+|[[Linen Pants]]
+|[[Clothing]]
+|''Protect your legs.''
+|-
+|[[File:Linen_Shirt_Icon.png|25x25px]]
+|[[File:Linen_Shirt_HD_Icon.png|25x25px]]
+|[[Linen Shirt]]
+|[[Clothing]]
+|''Hide from sun or snow.''
+|-
+|[[File:Magnet_Icon.png|25x25px]]
+|[[File:Magnet_HD_Icon.png|25x25px]]
+|[[Magnet]]
+|Other
+|''Highly attractive.''
+|-
+|[[File:Mango_Icon.png|25x25px]]
+|[[File:Mango_HD_Icon.png|25x25px]]
+|[[Mango]]
+|[[Food]] ([[Fruit]])
+|
+|-
+|[[File:Maple_Seed_Icon.png|25x25px]]
+|[[File:Maple_Seed_HD_Icon.png|25x25px]]
+|[[Maple Seed]]
+|[[Food]] ([[Seed]])
+|
+|-
+|[[File:Marble_Icon.png|25x25px]]
+|[[File:Marble_HD_Icon.png|25x25px]]
+|[[Marble]]
+|[[Block]] (Crafting)
+|
+|-
+|[[File:Marble_Column_Icon.png|25x25px]]
+|[[File:Marble_Column_HD_Icon.png|25x25px]]
+|[[Column|Marble Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Marble_Stairs_Icon.png|25x25px]]
+|[[File:Marble_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Marble Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Marble_White_Icon.png|25x25px]]
+|[[File:Marble_White_HD_Icon.png|25x25px]]
+|[[Marble White]]
+|[[Pigment]]
+|''For white paint or dye.''
+|-
+|[[File:Med_Landscape_Painting_Icon.png|25x25px]]
+|[[File:Med_Landscape_Painting_HD_Icon.png|25x25px]]
+|[[Painting|Med Landscape Painting]]
+|[[Painting]]
+|''Decorate your home.''
+|-
+|[[File:Med_Portrait_Painting_Icon.png|25x25px]]
+|[[File:Med_Portrait_Painting_HD_Icon.png|25x25px]]
+|[[Painting|Med Portrait Painting]]
+|[[Painting]]
+|''Decorate your home.''
+|-
+|[[File:Med_Square_Painting_Icon.png|25x25px]]
+|[[File:Med_Square_Painting_HD_Icon.png|25x25px]]
+|[[Painting|Med Square Painting]]
+|[[Painting]]
+|''Decorate your home.''
+|-
+|[[File:Metalwork_Bench_1_Icon.png|25x25px]]
+|[[File:Metalwork_Bench_1_HD_Icon.png|25x25px]]
+|[[Metalwork Bench]]
+|[[Crafting Surface]]
+|''Craft with metal.''
+|-
+|[[File:Mixing_Bench_Icon.png|25x25px]]
+|[[File:Mixing_Bench_HD_Icon.png|25x25px]]
+|[[Mixing Bench]]
+|[[Crafting Surface]]
+|''Paint the walls.''
+|-
+|[[File:North_Pole_Hat_Of_Warmth_Icon.png|25x25px]]
+|[[File:North_Pole_Hat_Of_Warmth_HD_Icon.png|25x25px]]
+|[[North Pole Hat Of Warmth]]
+|[[Clothing]] (Reward)
+|
+|-
+|[[File:Oil_Icon.png|25x25px]]
+|[[File:Oil_HD_Icon.png|25x25px]]
+|[[Oil]]
+|Other
+|''Stronger light in lanterns.''
+|-
+|[[File:Oil_Lantern_Icon.png|25x25px]]
+|[[File:Oil_Lantern_HD_Icon.png|25x25px]]
+|[[Oil Lantern]]
+|[[Light|Light Source]]
+|''Brighter than torches.''
+|-
+|[[File:Orange_Icon.png|25x25px]]
+|[[File:Orange_HD_Icon.png|25x25px]]
+|[[Orange]]
+|[[Food]] ([[Fruit]])
+|
+|-
+|[[File:Ownership_Sign_Icon.png|25x25px]]
+|[[File:Ownership_Sign_HD_Icon.png|25x25px]]
+|[[Ownership Sign]]
+|Other
+|''Protects nearby blocks.''
+|-
+|[[File:Paint_Icon.png|25x25px]]
+|[[File:Paint_HD_Icon.png|25x25px]]
+|[[Paint]]
+|Other
+|''Splash some color around.''
+|-
+|[[File:Paint_Stripper_Icon.png|25x25px]]
+|[[File:Paint_Stripper_HD_Icon.png|25x25px]]
+|[[Paint Stripper]]
+|Other
+|''Removes paint.''
+|-
+|[[File:Passenger_Car_Icon.png|25x25px]]
+|[[File:Passenger_Car_HD_Icon.png|25x25px]]
+|[[Passenger Car]]
+|[[:Category:Rail|Rail]]
+|''Carries 2 blockheads.''
+|-
+|[[File:Pig_Iron_Icon.png|25x25px]]
+|[[File:Pig_Iron_HD_Icon.png|25x25px]]
+|[[Pig Iron]]
+|[[Ingot]]
+|''More ingots for less ore!''
+|-
+|[[File:Pine_Cone_Icon.png|25x25px]]
+|[[File:Pine_Cone_HD_Icon.png|25x25px]]
+|[[Pine Cone]]
+|[[Seed]]
+|
+|-
+|[[File:Platinum_Block_Icon.png|25x25px]]
+|[[File:Platinum_Block_HD_Icon.png|25x25px]]
+|[[Platinum Block]]
+|[[Block]] (Crafting)
+|''For when gold's too cheap.''
+|-
+|[[File:Platinum_Coin_Icon.png|25x25px]]
+|[[File:Platinum_Coin_HD_Icon.png|25x25px]]
+|[[Platinum Coin]]
+|[[Currency]]
+|''Worth 100 gold coins.''
+|-
+|[[File:Platinum_Column_Icon.png|25x25px]]
+|[[File:Platinum_Column_HD_Icon.png|25x25px]]
+|[[Column|Platinum Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Platinum_Ingot_Icon.png|25x25px]]
+|[[File:Platinum_Ingot_HD_Icon.png|25x25px]]
+|[[Platinum Ingot]]
+|[[Ingot]]
+|''Highly valuable.''
+|-
+|[[File:Platinum_Nugget_Icon.png|25x25px]]
+|[[File:Platinum_Nugget_HD_Icon.png|25x25px]]
+|[[Platinum Nugget]]
+|[[Ore]]
+|
+|-
+|[[File:Platinum_Stairs_Icon.png|25x25px]]
+|[[File:Platinum_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Platinum Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Poison_Icon.png|25x25px]]
+|[[File:Poison_HD_Icon.png|25x25px]]
+|[[Poison]]
+|Other
+|
+|-
+|[[File:Portal_1_Icon.png|25x25px]]
+|[[File:Portal_1_HD_Icon.png|25x25px]]
+|[[Portal]]
+|[[Crafting Surface]]
+|''Place a portal anywhere.''
+|-
+|[[File:Portal_Chest_Icon.png|25x25px]]
+|[[File:Portal_Chest_HD_Icon.png|25x25px]]
+|[[Portal Chest]]
+|[[Container]]
+|''Store things across worlds.''
+|-
+|[[File:Press_1_Icon.png|25x25px]]
+|[[File:Press_1_HD_Icon.png|25x25px]]
+|[[Press]]
+|[[Crafting Surface]]
+|''Press oil or pigments.''
+|-
+|[[File:Prickly_Pear_Icon.png|25x25px]]
+|[[File:Prickly_Pear_HD_Icon.png|25x25px]]
+|[[Prickly Pear]]
+|[[Food]] ([[Fruit]])
+|
+|-
+|[[File:Rail_Icon.png|25x25px]]
+|[[File:Rail_HD_Icon.png|25x25px]]
+|[[Rail]]
+|[[:Category:Rail|Rail]]
+|''For trains.''
+|-
+|[[File:Rail_Handcar_Icon.png|25x25px]]
+|[[File:Rail_Handcar_HD_Icon.png|25x25px]]
+|[[Rail Handcar]]
+|[[:Category:Rail|Rail]]
+|''Ride the rails.''
+|-
+|[[File:Random_Ore_Icon.png|25x25px]]
+|[[File:Random_Ore_HD_Icon.png|25x25px]]
+|[[Ore|Random Ore]]
+|[[Ore]]
+|''Strike it lucky.''
+|-
+|[[File:Dodo_Meat_Raw_Icon.png|25x25px]]
+|[[File:Dodo_Meat_Raw_HD_Icon.png|25x25px]]
+|[[Dodo Meat|Raw Dodo Meat]]
+|[[Food]]
+|
+|-
+|[[File:Fish_Meat_Raw_Icon.png|25x25px]]
+|[[File:Fish_Meat_Raw_HD_Icon.png|25x25px]]
+|[[Fish (food)|Raw Fish]]
+|[[Food]]
+|
+|-
+|[[File:Raw_Resin_Icon.png|25x25px]]
+|[[File:Raw_Resin_HD_Icon.png|25x25px]]
+|[[Raw Resin]]
+|Other
+|''For epoxy & carbon fiber.''
+|-
+|[[File:Red_Bricks_Icon.png|25x25px]]
+|[[File:Red_Bricks_HD_Icon.png|25x25px]]
+|[[Red Bricks]]
+|[[Block]] (Crafting)
+|''Can't blow this down.''
+|-
+|[[File:Red_Marble_Icon.png|25x25px]]
+|[[File:Red_Marble_HD_Icon.png|25x25px]]
+|[[Red Marble]]
+|[[Block]] (Crafting)
+|
+|-
+|[[File:Red_Marble_Column_Icon.png|25x25px]]
+|[[File:Red_Marble_Column_HD_Icon.png|25x25px]]
+|[[Column|Red Marble Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Red_Marble_Stairs_Icon.png|25x25px]]
+|[[File:Red_Marble_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Red Marble Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Red_Ochre_Icon.png|25x25px]]
+|[[File:Red_Ochre_HD_Icon.png|25x25px]]
+|[[Red Ochre]]
+|[[Pigment]]
+|''Paint the town red.''
+|-
+|[[File:Refinery_Icon.png|25x25px]]
+|[[File:Refinery_HD_Icon.png|25x25px]]
+|[[Refinery]]
+|[[Crafting Surface]]
+|''Fuel & advanced materials.''
+|-
+|[[File:Reinforced_Platform_Icon.png|25x25px]]
+|[[File:Reinforced_Platform_HD_Icon.png|25x25px]]
+|[[Reinforced Platform]]
+|[[Block]] (Construction)
+|''Build floating platforms.''
+|-
+|[[File:Roasted_Coffee_Bean_Icon.png|25x25px]]
+|[[File:Roasted_Coffee_Bean_HD_Icon.png|25x25px]]
+|[[Roasted Coffee Bean]]
+|Other
+|''Brew for energy.''
+|-
+|[[File:Ruby_Icon.png|25x25px]]
+|[[File:Ruby_HD_Icon.png|25x25px]]
+|[[Ruby]]
+|[[Gem]]
+|
+|-
+|[[File:Ruby_Chandelier_Icon.png|25x25px]]
+|[[File:Ruby_Chandelier_HD_Icon.png|25x25px]]
+|[[Chandelier|Ruby Chandelier]]
+|[[Light|Light Source]]
+|''Moody extravagance.''
+|-
+|[[File:Pickaxe_Ruby_Icon.png|25x25px]]
+|[[File:Pickaxe_Ruby_HD_Icon.png|25x25px]]
+|[[Pickaxe|Ruby Pickaxe]]
+|[[Tool]]
+|''Get 5x from mining!''
+|-
+|[[File:Safe_Icon.png|25x25px]]
+|[[File:Safe_HD_Icon.png|25x25px]]
+|[[Safe]]
+|[[Container]]
+|''Safe from other players.''
+|-
+|[[File:Sand_Icon.png|25x25px]]
+|[[File:Sand_HD_Icon.png|25x25px]]
+|[[Sand]]
+|[[Block]] (Crafting)
+|''Life's a beach.''
+|-
+|[[File:Sandstone_Icon.png|25x25px]]
+|[[File:Sandstone_HD_Icon.png|25x25px]]
+|[[Sandstone]]
+|[[Block]] (Crafting)
+|
+|-
+|[[File:Sandstone_Column_Icon.png|25x25px]]
+|[[File:Sandstone_Column_HD_Icon.png|25x25px]]
+|[[Column|Sandstone Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Sandstone_Stairs_Icon.png|25x25px]]
+|[[File:Sandstone_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Sandstone Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Sapphire_Icon.png|25x25px]]
+|[[File:Sapphire_HD_Icon.png|25x25px]]
+|[[Sapphire]]
+|[[Gem]]
+|
+|-
+|[[File:Sapphire_Chandelier_Icon.png|25x25px]]
+|[[File:Sapphire_Chandelier_HD_Icon.png|25x25px]]
+|[[Chandelier|Sapphire Chandelier]]
+|[[Light|Light Source]]
+|''A bright blue glow.''
+|-
+|[[File:Pickaxe_Sapphire_Icon.png|25x25px]]
+|[[File:Pickaxe_Sapphire_HD_Icon.png|25x25px]]
+|[[Pickaxe|Sapphire Pickaxe]]
+|[[Tool]]
+|''Get triple from mining!''
+|-
+|[[File:Shark_Bucket_Icon.png|25x25px]]
+|[[File:Shark_Bucket_HD_Icon.png|25x25px]]
+|[[Shark Bucket]]
+|Other
+|
+|-
+|[[File:Shark_Jaw_Icon.png|25x25px]]
+|[[File:Shark_Jaw_HD_Icon.png|25x25px]]
+|[[Shark Jaw]]
+|Other
+|
+|-
+|[[File:Shelf_Icon.png|25x25px]]
+|[[File:Shelf_HD_Icon.png|25x25px]]
+|[[Shelf]]
+|[[Container]]
+|''Display things.''
+|-
+|[[File:Shop_Icon.png|25x25px]]
+|[[File:Shop_HD_Icon.png|25x25px]]
+|[[Shop]]
+|Other
+|''Sell items in multiplayer.''
+|-
+|[[File:Sign_Icon.png|25x25px]]
+|[[File:Sign_HD_Icon.png|25x25px]]
+|[[Sign]]
+|Other
+|''Home sweet home.''
+|-
+|[[File:Silicon_Crystal_Icon.png|25x25px]]
+|[[File:Silicon_Crystal_HD_Icon.png|25x25px]]
+|[[Silicon Crystal]]
+|[[:Category:Electric|Electric]]
+|''Pure silicon.''
+|-
+|[[File:Silicon_Ingot_Icon.png|25x25px]]
+|[[File:Silicon_Ingot_HD_Icon.png|25x25px]]
+|[[Silicon Ingot]]
+|[[Ingot]]
+|''Unrefined silicon.''
+|-
+|[[File:Silicon_Wafer_Icon.png|25x25px]]
+|[[File:Silicon_Wafer_HD_Icon.png|25x25px]]
+|[[Silicon Wafer]]
+|[[:Category:Electric|Electric]]
+|''For advanced electronics.''
+|-
+|[[File:Small_Landscape_Painting_Icon.png|25x25px]]
+|[[File:Small_Landscape_Painting_HD_Icon.png|25x25px]]
+|[[Painting|Small Landscape Painting]]
+|[[Painting]]
+|''Decorate your home.''
+|-
+|[[File:Small_Portrait_Painting_Icon.png|25x25px]]
+|[[File:Small_Portrait_Painting_HD_Icon.png|25x25px]]
+|[[Painting|Small Portrait Painting]]
+|[[Painting]]
+|''Decorate your home.''
+|-
+|[[File:Small_Square_Painting_Icon.png|25x25px]]
+|[[File:Small_Square_Painting_HD_Icon.png|25x25px]]
+|[[Painting|Small Square Painting]]
+|[[Painting]]
+|''Decorate your home.''
+|-
+|[[File:Soft_Bed_Icon.png|25x25px]]
+|[[File:Soft_Bed_HD_Icon.png|25x25px]]
+|[[Soft Bed]]
+|Bed
+|''For a better night's sleep.''
+|-
+|[[File:Solar_Panel_Icon.png|25x25px]]
+|[[File:Solar_Panel_HD_Icon.png|25x25px]]
+|[[Solar Panel]]
+|[[:Category:Electric|Electric]]
+|''Electricity from the sun.''
+|-
+|[[File:South_Pole_Boots_Of_Speed_Icon.png|25x25px]]
+|[[File:South_Pole_Boots_Of_Speed_HD_Icon.png|25x25px]]
+|[[South Pole Boots Of Speed]]
+|[[Clothing]] (Reward)
+|
+|-
+|[[File:Steam_Engine_Icon.png|25x25px]]
+|[[File:Steam_Engine_HD_Icon.png|25x25px]]
+|[[Steam Engine]]
+|[[:Category:Electric|Electric]]
+|''Enter the industrial age.''
+|-
+|[[File:Steam_Generator_Icon.png|25x25px]]
+|[[File:Steam_Generator_HD_Icon.png|25x25px]]
+|[[Steam Generator]]
+|[[:Category:Electric|Electric]]
+|''Burns fuel for electricity.''
+|-
+|[[File:Steam_Locomotive_Icon.png|25x25px]]
+|[[File:Steam_Locomotive_HD_Icon.png|25x25px]]
+|[[Steam Locomotive]]
+|[[:Category:Rail|Rail]]
+|''For long journeys.''
+|-
+|[[File:Steel_Block_Icon.png|25x25px]]
+|[[File:Steel_Block_HD_Icon.png|25x25px]]
+|[[Steel Block]]
+|[[Block]] (Crafting)
+|''Stronger than iron.''
+|-
+|[[File:Steel_Column_Icon.png|25x25px]]
+|[[File:Steel_Column_HD_Icon.png|25x25px]]
+|[[Column|Steel Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Steel_Downlight_Icon.png|25x25px]]
+|[[File:Steel_Downlight_HD_Icon.png|25x25px]]
+|[[Steel Downlight]]
+|[[Light|Light Source]]
+|''A directional spotlight.''
+|-
+|[[File:Steel_Ingot_Icon.png|25x25px]]
+|[[File:Steel_Ingot_HD_Icon.png|25x25px]]
+|[[Steel Ingot]]
+|[[Ingot]]
+|''For a better pickaxe.''
+|-
+|[[File:Steel_Lantern_Icon.png|25x25px]]
+|[[File:Steel_Lantern_HD_Icon.png|25x25px]]
+|[[Steel Lantern]]
+|[[Light|Light Source]]
+|''Bright and waterproof.''
+|-
+|[[File:Pickaxe_Steel_Icon.png|25x25px]]
+|[[File:Pickaxe_Steel_HD_Icon.png|25x25px]]
+|[[Pickaxe|Steel Pickaxe]]
+|[[Tool]]
+|''Better than iron.''
+|-
+|[[File:Steel_Stairs_Icon.png|25x25px]]
+|[[File:Steel_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Steel Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Steel_Uplight_Icon.png|25x25px]]
+|[[File:Steel_Uplight_HD_Icon.png|25x25px]]
+|[[Steel Uplight]]
+|[[Light|Light Source]]
+|''A directional spotlight.''
+|-
+|[[File:Stick_Icon.png|25x25px]]
+|[[File:Stick_HD_Icon.png|25x25px]]
+|[[Stick]]
+|Other
+|
+|-
+|[[File:Stone_Icon.png|25x25px]]
+|[[File:Stone_HD_Icon.png|25x25px]]
+|[[Stone]]
+|[[Block]] (Crafting)
+|
+|-
+|[[File:Axe_Stone_Icon.png|25x25px]]
+|[[File:Axe_Stone_HD_Icon.png|25x25px]]
+|[[Axe|Stone Axe]]
+|[[Tool]]
+|''Chop faster than flint.''
+|-
+|[[File:Stone_Column_Icon.png|25x25px]]
+|[[File:Stone_Column_HD_Icon.png|25x25px]]
+|[[Column|Stone Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Pickaxe_Stone_Icon.png|25x25px]]
+|[[File:Pickaxe_Stone_HD_Icon.png|25x25px]]
+|[[Pickaxe|Stone Pickaxe]]
+|[[Tool]]
+|''Mine faster than flint.''
+|-
+|[[File:Spade_Stone_Icon.png|25x25px]]
+|[[File:Spade_Stone_HD_Icon.png|25x25px]]
+|[[Spade|Stone Spade]]
+|[[Tool]]
+|''Dig even faster.''
+|-
+|[[File:Stone_Stairs_Icon.png|25x25px]]
+|[[File:Stone_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Stone Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:String_Icon.png|25x25px]]
+|[[File:String_HD_Icon.png|25x25px]]
+|[[String]]
+|Other
+|''How long?''
+|-
+|[[File:Sunflower_Seed_Icon.png|25x25px]]
+|[[File:Sunflower_Seed_HD_Icon.png|25x25px]]
+|[[Sunflower Seed]]
+|[[Food]] ([[Seed]])
+|
+|-
+|[[File:Sunrise_Hat_Of_Fullness_Icon.png|25x25px]]
+|[[File:Sunrise_Hat_Of_Fullness_HD_Icon.png|25x25px]]
+|[[Sunrise Hat Of Fullness]]
+|[[Clothing]] (Reward)
+|
+|-
+|[[File:Sunset_Skirt_Of_Happiness_Icon.png|25x25px]]
+|[[File:Sunset_Skirt_Of_Happiness_HD_Icon.png|25x25px]]
+|[[Sunset Skirt Of Happiness]]
+|[[Clothing]] (Reward)
+|
+|-
+|[[File:Tailor's_Bench_1_Icon.png|25x25px]]
+|[[File:Tailor's_Bench_1_HD_Icon.png|25x25px]]
+|[[Tailor's Bench]]
+|[[Crafting Surface]]
+|''Craft clothing.''
+|-
+|[[File:Teleport_Here_Icon.png|25x25px]]
+|[[File:Teleport_Here_HD_Icon.png|25x25px]]
+|[[Teleport Here]]
+|Other
+|''Warp to this portal now.''
+|-
+|[[File:Time_Crystal_Icon.png|25x25px]]
+|[[File:Time_Crystal_HD_Icon.png|25x25px]]
+|[[Time Crystal]]
+|Other
+|''Purchase time crystals and save time.''
+|-
+|[[File:Tin_Armor_Leggings_Icon.png|25x25px]]
+|[[File:Tin_Armor_Leggings_HD_Icon.png|25x25px]]
+|[[Tin Armor Leggings]]
+|[[Armor]]
+|''Armor for your legs.''
+|-
+|[[File:Tin_Block_Icon.png|25x25px]]
+|[[File:Tin_Block_HD_Icon.png|25x25px]]
+|[[Tin Block]]
+|[[Block]] (Crafting)
+|''Factory finish.''
+|-
+|[[File:Tin_Boots_Icon.png|25x25px]]
+|[[File:Tin_Boots_HD_Icon.png|25x25px]]
+|[[Tin Boots]]
+|[[Armor]]
+|''Keep your toes.''
+|-
+|[[File:Tin_Bucket_Icon.png|25x25px]]
+|[[File:Tin_Bucket_HD_Icon.png|25x25px]]
+|[[Tin Bucket]]
+|[[Container]]
+|''Carry paint or water.''
+|-
+|[[File:Tin_Chest_Plate_Icon.png|25x25px]]
+|[[File:Tin_Chest_Plate_HD_Icon.png|25x25px]]
+|[[Tin Chest Plate]]
+|[[Armor]]
+|''Tin man style.''
+|-
+|[[File:Tin_Column_Icon.png|25x25px]]
+|[[File:Tin_Column_HD_Icon.png|25x25px]]
+|[[Column|Tin Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Tin_Foil_Icon.png|25x25px]]
+|[[File:Tin_Foil_HD_Icon.png|25x25px]]
+|[[Tin Foil]]
+|Other
+|''Shiny!''
+|-
+|[[File:Tin_Foil_Hat_Icon.png|25x25px]]
+|[[File:Tin_Foil_Hat_HD_Icon.png|25x25px]]
+|[[Tin Foil Hat]]
+|[[Clothing]]
+|''Guard against mind control.''
+|-
+|[[File:Tin_Helmet_Icon.png|25x25px]]
+|[[File:Tin_Helmet_HD_Icon.png|25x25px]]
+|[[Tin Helmet]]
+|[[Armor]]
+|''Protects your noggin.''
+|-
+|[[File:Tin_Ingot_Icon.png|25x25px]]
+|[[File:Tin_Ingot_HD_Icon.png|25x25px]]
+|[[Tin Ingot]]
+|[[Ingot]]
+|''Craft with tin.''
+|-
+|[[File:Tin_Ore_Icon.png|25x25px]]
+|[[File:Tin_Ore_HD_Icon.png|25x25px]]
+|[[Tin Ore]]
+|[[Ore]]
+|''Tin delivered to your door.''
+|-
+|[[File:Spade_Tin_Icon.png|25x25px]]
+|[[File:Spade_Tin_HD_Icon.png|25x25px]]
+|[[Spade|Tin Spade]]
+|[[Tool]]
+|''Clear dirt with one dig.''
+|-
+|[[File:Tin_Stairs_Icon.png|25x25px]]
+|[[File:Tin_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Tin Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Titanium_Block_Icon.png|25x25px]]
+|[[File:Titanium_Block_HD_Icon.png|25x25px]]
+|[[Titanium Block]]
+|[[Block]] (Crafting)
+|''Stronger than steel.''
+|-
+|[[File:Titanium_Boots_Icon.png|25x25px]]
+|[[File:Titanium_Boots_HD_Icon.png|25x25px]]
+|[[Titanium Boots]]
+|[[Armor]]
+|''Light and strong.''
+|-
+|[[File:Titanium_Chest_Plate_Icon.png|25x25px]]
+|[[File:Titanium_Chest_Plate_HD_Icon.png|25x25px]]
+|[[Titanium Chest Plate]]
+|[[Armor]]
+|''Light and strong.''
+|-
+|[[File:Titanium_Column_Icon.png|25x25px]]
+|[[File:Titanium_Column_HD_Icon.png|25x25px]]
+|[[Column|Titanium Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Titanium_Helmet_Icon.png|25x25px]]
+|[[File:Titanium_Helmet_HD_Icon.png|25x25px]]
+|[[Titanium Helmet]]
+|[[Armor]]
+|''Light and strong.''
+|-
+|[[File:Titanium_Ingot_Icon.png|25x25px]]
+|[[File:Titanium_Ingot_HD_Icon.png|25x25px]]
+|[[Titanium Ingot]]
+|[[Ingot]]
+|''Light and strong.''
+|-
+|[[File:Titanium_Leggings_Icon.png|25x25px]]
+|[[File:Titanium_Leggings_HD_Icon.png|25x25px]]
+|[[Titanium Leggings]]
+|[[Armor]]
+|''Light and strong.''
+|-
+|[[File:Titanium_Ore_Icon.png|25x25px]]
+|[[File:Titanium_Ore_HD_Icon.png|25x25px]]
+|[[Titanium Ore]]
+|[[Ore]]
+|
+|-
+|[[File:Pickaxe_Titanium_Icon.png|25x25px]]
+|[[File:Pickaxe_Titanium_HD_Icon.png|25x25px]]
+|[[Pickaxe|Titanium Pickaxe]]
+|[[Tool]]
+|''Better than steel.''
+|-
+|[[File:Titanium_Stairs_Icon.png|25x25px]]
+|[[File:Titanium_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Titanium Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Sword_Titanium_Icon.png|25x25px]]
+|[[File:Sword_Titanium_HD_Icon.png|25x25px]]
+|[[Sword|Titanium Sword]]
+|[[Tool]]
+|''Very strong and sharp.''
+|-
+|[[File:Tool_Bench_1_Icon.png|25x25px]]
+|[[File:Tool_Bench_1_HD_Icon.png|25x25px]]
+|[[Tool Bench]]
+|[[Crafting Surface]]
+|''Tools and weapons.''
+|-
+|[[File:Trade_Portal_Icon.png|25x25px]]
+|[[File:Trade_Portal_HD_Icon.png|25x25px]]
+|[[Trade Portal]]
+|Other
+|''Trade with the universe.''
+|-
+|[[File:Train_Station_Icon.png|25x25px]]
+|[[File:Train_Station_HD_Icon.png|25x25px]]
+|[[Train Station]]
+|[[:Category:Rail|Rail]]
+|''All aboard!''
+|-
+|[[File:Train_Wheel_Icon.png|25x25px]]
+|[[File:Train_Wheel_HD_Icon.png|25x25px]]
+|[[Train Wheel]]
+|[[:Category:Rail|Rail]]
+|''For trains.''
+|-
+|[[File:Train_Yard_Icon.png|25x25px]]
+|[[File:Train_Yard_HD_Icon.png|25x25px]]
+|[[Train Yard]]
+|[[Crafting Surface]]
+|''Build rail & trains.''
+|-
+|[[File:Trapdoor_Icon.png|25x25px]]
+|[[File:Trapdoor_HD_Icon.png|25x25px]]
+|[[Trapdoor]]
+|[[Block]] (Construction)
+|''A door for the floor.''
+|-
+|[[File:Tulip_Bulb_Icon.png|25x25px]]
+|[[File:Tulip_Bulb_HD_Icon.png|25x25px]]
+|[[Tulip Bulb]]
+|[[Seed]]
+|
+|-
+|[[File:Tulip_Seed_Icon.png|25x25px]]
+|[[File:Tulip_Seed_HD_Icon.png|25x25px]]
+|[[Tulip Seed]]
+|[[Seed]]
+|
+|-
+|[[File:Tyrian_Purple_Icon.png|25x25px]]
+|[[File:Tyrian_Purple_HD_Icon.png|25x25px]]
+|[[Tyrian Purple]]
+|[[Pigment]]
+|''The pigment of royalty.''
+|-
+|[[File:Ultramarine_Blue_Icon.png|25x25px]]
+|[[File:Ultramarine_Blue_HD_Icon.png|25x25px]]
+|[[Ultramarine Blue]]
+|[[Pigment]]
+|''Ultra cool.''
+|-
+|[[File:Vine_Icon.png|25x25px]]
+|[[File:Vine_HD_Icon.png|25x25px]]
+|[[Vine]]
+|[[Seed]]
+|
+|-
+|[[File:Window_Icon.png|25x25px]]
+|[[File:Window_HD_Icon.png|25x25px]]
+|[[Window]]
+|Other
+|''Let the daylight in.''
+|-
+|[[File:Wood_Icon.png|25x25px]]
+|[[File:Wood_HD_Icon.png|25x25px]]
+|[[Wood]]
+|[[Block]] (Crafting)
+|
+|-
+|[[File:Wood_Column_Icon.png|25x25px]]
+|[[File:Wood_Column_HD_Icon.png|25x25px]]
+|[[Column|Wood Column]]
+|[[Column]]
+|''For grand designs.''
+|-
+|[[File:Wood_Stairs_Icon.png|25x25px]]
+|[[File:Wood_Stairs_HD_Icon.png|25x25px]]
+|[[Stairs|Wood Stairs]]
+|[[Stairs]]
+|''An easier path.''
+|-
+|[[File:Wooden_Bed_Icon.png|25x25px]]
+|[[File:Wooden_Bed_HD_Icon.png|25x25px]]
+|[[Wooden Bed]]
+|Bed
+|''Get some rest.''
+|-
+|[[File:Wooden_Door_Icon.png|25x25px]]
+|[[File:Wooden_Door_HD_Icon.png|25x25px]]
+|[[Wooden Door]]
+|[[Block]] (Construction)
+|''Keep the animals out.''
+|-
+|[[File:Woodwork_Bench_Icon.png|25x25px]]
+|[[File:Woodwork_Bench_HD_Icon.png|25x25px]]
+|[[Woodwork Bench]]
+|[[Crafting Surface]]
+|''Craft with wood.''
+|-
+|[[File:Workbench_1_Icon.png|25x25px]]
+|[[File:Workbench_1_HD_Icon.png|25x25px]]
+|[[Workbench]]
+|[[Crafting Surface]]
+|''The gateway to crafting.''
+|-
+|[[File:World_Credit_Icon.png|25x25px]]
+|[[File:World_Credit_HD_Icon.png|25x25px]]
+|[[World Credit]]
+|Other
+|''Add credit to this server.''
+|-
+|[[File:Worm_Icon.png|25x25px]]
+|[[File:Worm_HD_Icon.png|25x25px]]
+|[[Worm]]
+|[[Food]]
+|
+|}
