@@ -1,0 +1,119 @@
+{{Stub}} Eating '''food''' replenishes a [[blockhead]]'s [[Health Bar|health]] and [[Hunger Bar|hunger]] bars. Main types of food include [[fruit]], [[Vegetable|vegetables]], and some [[Seed|seeds]]. Fruits and vegetables restore a medium amount of the hunger bar, while seeds restore very little. Meat, cooked and uncooked, as well as [[Dodo Stew|dodo stew]] and [[Fish Curry|fish curry]], restore a large portion of the hunger bar.
+
+Here's a list of foods categorized by how much they fill the hunger bar:
+
+== Low Filling Foods ==
+These foods refill a blockhead's hunger bar by approximately 5%.
+
+{| class="wikitable sortable"
+! class="unsortable" | Icon
+! Name
+! Source
+|-
+| [[File:Coffee_Icon.png|25x25px]]
+| [[Coffee]]
+| Crafted from a [[Bucket Of Water|bucket of water]], [[Coffee Cherry|coffee cherry]], and [[cup]]. When drunk, it also refills the [[Energy Bar|energy bar]].
+|-
+| [[File:Worm_Icon.png|25x25px]]
+| [[Worm]]
+| Digging [[dirt]] or [[compost]] with any [[tool]] has a chance to drop a worm per stroke.
+|-
+| [[File:Flax_Seed_Icon.png|25x25px]]
+| [[Flax Seed]]
+| Harvesting [[Flax Bush|flax bushes]]. Also dropped from despawning flax bushes.
+|-
+| [[File:Sunflower_Seed_Icon.png|25x25px]]
+| [[Sunflower Seed]]
+| Harvesting [[Sunflower|sunflowers]]. Also dropped from despawning sunflowers.
+|}
+
+== Medium Filling Foods ==
+These foods fill a blockhead's hunger bar by approximately 20%.
+
+{| class="wikitable sortable"
+! class="unsortable" | Icon
+! Name
+! Source
+|-
+| [[File:Apple_Icon.png|25x25px]]
+| [[Apple]]
+| Harvested from [[Apple Tree|apple trees]].
+|-
+| [[File:Carrot_Icon.png|25x25px]]
+| [[Carrot]]
+| Harvesting [[Carrot Plant|carrot plants]]. Dropped from despawning carrot plants and some dying [[Donkey|donkeys]].
+|-
+| [[File:Cherry_Icon.png|25x25px]]
+| [[Cherry]]
+| Harvested from [[Cherry Tree|cherry trees]].
+|-
+| [[File:Coconut_Icon.png|25x25px]]
+| [[Coconut]]
+| Harvested from [[Coconut Tree|coconut trees]].
+|-
+| [[File:Coffee_Cherry_Icon.png|25x25px]]
+| [[Coffee Cherry]]
+| Harvested from [[Coffee Cherry Tree|coffee cherry trees]]. When eaten, it also restores [[Energy Bar|energy]].
+|-
+| [[File:Dodo_Egg_Icon.png|25x25px]]
+| [[Dodo Egg]]
+| Occasionally spawned near [[Dodo|dodo birds]].
+|-
+| [[File:Kelp_Icon.png|25x25px]]
+| [[Kelp]]
+| Harvesting [[kelp]]. May be dropped by kelp despawning due to [[ice]].
+|-
+| [[File:Lime_Icon.png|25x25px]]
+| [[Lime]]
+| A per-stroke chance while [[mining]] [[limestone]]. Also harvested from [[Lime Tree|lime trees]].
+|-
+| [[File:Mango_Icon.png|25x25px]]
+| [[Mango]]
+| Harvested from [[Mango Tree|mango trees]].
+|-
+| [[File:Orange_Icon.png|25x25px]]
+| [[Orange]]
+| Harvested from [[Orange Tree|orange trees]].
+|}
+
+== High Filling Foods ==
+These foods fill a large portion of a blockhead's hunger bar.
+
+{| class="wikitable sortable"
+! class="unsortable" | Icon
+! Name
+! Source
+|-
+| [[File:Dodo_Meat_Raw_Icon.png|25x25px]]
+| [[Dodo Meat|Raw Dodo Meat]]
+| Killing [[dodo]] birds. Dropped when [[dodo]] birds die.
+|-
+| [[File:Fish_Meat_Raw_Icon.png|25x25px]]
+| [[Fish (food)|Raw Fish]]
+| Killing either [[Shark|sharks]] or [[Fish (creature)|fish]].
+|-
+| [[File:Cooked_Dodo_Meat_Icon.png|25x25px]]
+| [[Dodo Meat|Cooked Dodo Meat]]
+| Cooking [[Dodo Meat|raw dodo meat]] at a [[campfire]] or [[Electric Stove|electric stove]].
+|-
+| [[File:Cooked_Fish_Icon.png|25x25px]]
+| [[Fish (food)|Cooked Fish]]
+| Cooking [[Fish (food)|raw fish meat]] with [[Tin Foil|tin foil]] at a [[campfire]] or [[Electric Stove|electric stove]].
+|}
+
+== Maximum Filling Foods ==
+These foods fill a blockhead's hunger bar by approximately 75%. If this completely fills the bar, it will turn golden and keep the blockhead full (not reducing) for a few minutes.
+
+{| class="wikitable sortable"
+! class="unsortable" | Icon
+! Name
+! Source
+|-
+| [[File:Dodo_Stew_Icon.png|25x25px]]
+| [[Dodo Stew]]
+| Crafted using an [[Iron Pot|iron pot]], [[Dodo Meat|raw dodo meat]], [[carrot]], and [[corn]] at an [[Electric Stove|electric stove]].
+|-
+| [[File:Fish_Curry_Icon.png|25x25px]]
+| [[Fish Curry]]
+| Crafted using an [[Iron Pot|iron pot]], [[Fish (food)|raw fish]], [[chilli]], and [[coconut]] at an [[Electric Stove|electric stove]].
+|}
