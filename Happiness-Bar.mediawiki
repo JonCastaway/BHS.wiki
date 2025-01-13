@@ -1,0 +1,5 @@
+[[Happiness Bar]] A [[blockhead]]'s '''happiness bar''' shows the speed of a blockhead. It is calculated according to [[Hunger Bar|hunger]], [[Environment Bar|environment]], [[Energy Bar|energy]], and [[Health Bar|health]] bars. When the happiness bar lowers, so does the blockhead's speed. By keeping the happiness bar at maximum, a blockhead will be able to [[travel]] faster, [[Crafting|craft]] quicker, and [[Mining|mine]] faster.
+
+Unless a blockhead is wearing the [[Sunset Skirt Of Happiness|sunset skirt of happiness]], the happiness bar will not be higher than the health bar. If all other bars are at maximum except happiness, it might be worth checking to see if the health bar was overlooked.
+
+In addition to showing a blockhead's happiness bar, the status window displays text with a general description of its happiness or energy level (marked as 6 on the graphic to the right) with messages such as "Very happy!" or "Happy." [[Bed|Sleeping]], [[Food|eating]], and moving to a bright or enclosed area can increase a blockhead's happiness.
