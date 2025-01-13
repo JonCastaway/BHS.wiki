@@ -1,0 +1,13 @@
+{{Stub}}
+[[File:Character_Status_Window.png|right|thumb|200x200px|Environment Bar]]
+A [[blockhead]]'s '''environment bar''' indicates how the surrounding environment affects the character. This bar influences the blockhead's [[Happiness Bar|happiness bar]], which in turn affects the speed of actions like crafting and mining. It may also impact the full recovery of [[Energy Bar|energy]] when [[Sleep|sleeping]] on the ground.
+
+== Decreasing ==
+[[Weather]] conditions can negatively impact a blockhead's environment bar. Exposure to rain or snow can make a blockhead cold or wet. In the dark, whether at night, in an unlit cave, or other dark places, the environment bar decreases. During these times, a blockhead will seek shelter or more [[light]].
+
+When cold, a blockhead will begin to shiver, which is visible only when the blockhead is idle, [[Sleep|sleeping]], or [[Meditate|meditating]]. Prolonged cold exposure results in health loss.
+
+When hot, a blockhead will emit [[smoke]] and eventually suffer a loss of [[Health Bar|health]].
+
+== Increasing ==
+To improve a blockhead's environment bar, provide adequate light, shelter, or appropriate [[clothing]], move the blockhead away from sources of heat like [[magma]], or have the blockhead [[meditate]].
