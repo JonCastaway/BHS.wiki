@@ -1,5 +1,4 @@
-{{Stub}}
-[[File:Character_Status_Window.png|right|thumb|200x200px|Environment Bar]]
+[[Environment Bar]]
 A [[blockhead]]'s '''environment bar''' indicates how the surrounding environment affects the character. This bar influences the blockhead's [[Happiness Bar|happiness bar]], which in turn affects the speed of actions like crafting and mining. It may also impact the full recovery of [[Energy Bar|energy]] when [[Sleep|sleeping]] on the ground.
 
 == Decreasing ==
