@@ -1,0 +1,131 @@
+Hunger is one of a [[Blockhead]]'s primary [[:Category:Attribute|attributes]], and is referenced by its '''hunger bar'''.
+
+== Terminology ==
+While it would be more accurate to say that a decrease in a blockhead's hunger bar increases its hunger, it's not unusual for game descriptions to drop the word "bar" and thus invert the meaning of the word "hunger" in casual use.
+
+== Display ==
+A blockhead's hunger bar is included in its [[User Interface#Character Status Window|character status window]], which is displayed when its character status icon is tapped while it is selected. The bar is also provided in a pop-up window above the active Blockhead when an edible [[Items|item]] has just been selected from its [[inventory]], which includes a button for it to eat one (per tap) of that item.
+
+As with other attribute bars, a hunger bar changes color from right to left as it decreases, the reverse as it increases. The darker (or red) color is how much of the bar is empty. A golden (yellow) hunger bar is not only maxed out, but will remain so for a while before it begins to reduce again.
+
+== Decreasing ==
+If its hunger bar reaches zero, a Blockhead will start losing [[Health Bar|health]].
+
+The hunger bar only decreases if the Blockhead is performing energetic actions like [[mining]] or [[crafting]]. However, it depletes at a slower rate than the [[Energy Bar|energy bar]]. The only way to stop the hunger bar from declining is to [[meditate]] and, of course, wear the [[Sunrise Hat Of Fullness|sunrise hat of fullness]].
+
+== Restoring the Hunger Bar ==
+Without the sunrise hat of fullness, the only way to restore a hunger bar that has been depleted is to have the affected Blockhead eat any of a variety of [[:Category:Food|foods]] available in the game. [[Seed|Seeds]] and [[Worm|worms]] restore very small amounts of a hunger bar, while most [[fruit]] provide around 20% (one fifth) of a Blockhead's total hunger needs. Meat ([[Dodo Meat|dodo]] or [[Fish (food)|fish]]) restores more of a hunger bar than fruit. Raw meat provides less restoration than cooked meat.
+
+All of the following items except for cooked meats may be obtained by [[Meditate|meditating]].
+
+=== Low filling foods ===
+These foods below fill a Blockhead's hunger bar slightly.
+{| class="wikitable sortable"
+! class="unsortable" |
+!Name
+!Where found
+|-
+|[[File:Coffee_Icon.png|25x25px]]
+|[[Coffee]]
+|Crafted from a [[Bucket Of Water|bucket of water]], [[Coffee Cherry|coffee cherry]], and [[cup]]. When drank, it refills the [[Energy Bar|energy bar]] as well.
+|-
+|[[File:Worm_Icon.png|25x25px]]
+|[[Worm]]
+|Digging [[dirt]] or [[compost]] with any [[tool]] with a per-stroke chance a worm will drop.
+|-
+|[[File:Flax_Seed_Icon.png|25x25px]]
+|[[Flax Seed]]
+|Harvesting [[Flax Bush|flax bushes]]. Dropped from despawning flax bushes.
+|-
+|[[File:Sunflower_Seed_Icon.png|25x25px]]
+|[[Sunflower Seed]]
+|Harvesting [[Sunflower|sunflowers]]. Dropped from despawning sunflowers.
+|}
+
+=== Medium filling foods ===
+These foods below fill a Blockhead's hunger bar somewhat.
+{| class="wikitable sortable"
+! class="unsortable" |
+!Name
+!Where found
+|-
+|[[File:Apple_Icon.png|25x25px]]
+|[[Apple]]
+|Harvesting from [[Apple Tree|apple trees]].
+|-
+|[[File:Carrot_Icon.png|25x25px]]
+|[[Carrot]]
+|Harvesting [[Carrot Plant|carrot plants]]. Dropped from despawning carrot plants and some dying [[Donkey|donkeys]].
+|-
+|[[File:Cherry_Icon.png|25x25px]]
+|[[Cherry]]
+|Harvesting from [[Cherry Tree|cherry trees]].
+|-
+|[[File:Coconut_Icon.png|25x25px]]
+|[[Coconut]]
+|Harvesting from [[Coconut Tree|coconut trees]].
+|-
+|[[File:Coffee_Cherry_Icon.png|25x25px]]
+|[[Coffee Cherry]]
+|Harvesting from [[Coffee Cherry Tree|coffee cherry trees]]. When eaten, it restores [[Energy Bar|energy]] as well.
+|-
+|[[File:Dodo_Egg_Icon.png|25x25px]]
+|[[Dodo Egg]]
+|Occasionally spawned near [[Dodo|dodo birds]].
+|-
+|[[File:Kelp_Icon.png|25x25px]]
+|[[Kelp]]
+|Harvesting [[kelp]]. May be dropped by kelp despawning due to [[ice]].
+|-
+|[[File:Lime_Icon.png|25x25px]]
+|[[Lime]]
+|A per-stroke chance while [[mining]] [[limestone]]. Harvesting from [[Lime Tree|lime trees]].
+|-
+|[[File:Mango_Icon.png|25x25px]]
+|[[Mango]]
+|Harvesting from [[Mango Tree|mango trees]].
+|-
+|[[File:Orange_Icon.png|25x25px]]
+|[[Orange]]
+|Harvesting from [[Orange Tree|orange trees]].
+|}
+
+=== Large filling foods ===
+These foods below fill a large amount of a Blockhead's hunger bar.
+{| class="wikitable sortable"
+! class="unsortable" |
+!Name
+!Where found
+|-
+|[[File:Dodo_Meat_Raw_Icon.png|25x25px]]
+|[[Dodo Meat|Raw Dodo Meat]]
+|Killing [[dodo]] birds. Dropped when [[dodo]] birds die.
+|-
+|[[File:Fish_Meat_Raw_Icon.png|25x25px]]
+|[[Fish (food)|Raw Fish]]
+|Killing either [[Shark|sharks]] or [[Fish (creature)|fish]].
+|-
+|[[File:Cooked_Dodo_Meat_Icon.png|25x25px]]
+|[[Dodo Meat|Cooked Dodo Meat]]
+|Cooking [[Dodo Meat|raw dodo meat]] at a [[campfire]] or [[Electric Stove|electric stove]].
+|-
+|[[File:Cooked_Fish_Icon.png|25x25px]]
+|[[Fish (food)|Cooked Fish]]
+|Cooking [[Fish (food)|raw fish meat]] with [[Tin Foil|tin foil]] at a [[campfire]] or [[Electric Stove|electric stove]].
+|}
+
+=== Maximum filling foods ===
+These foods below fill a Blockhead's hunger bar by about 3/4 of its entire length. If this completely fills the bar, it will turn golden and keeping the Blockhead full (not reducing) for a few minutes.
+{| class="wikitable sortable"
+! class="unsortable" |
+!Name
+!Where found
+|-
+|[[File:Dodo_Stew_Icon.png|25x25px]]
+|[[Dodo Stew]]
+|Crafted using an [[Iron Pot|iron pot]], [[Dodo Meat|raw dodo meat]], [[carrot]], and [[corn]] at an [[Electric Stove|electric stove]].
+|-
+|[[File:Fish_Curry_Icon.png|25x25px]]
+|[[Fish Curry]]
+|Crafted using an [[Iron Pot|iron pot]], [[Fish (food)|raw fish]], [[chilli]], and [[coconut]] at an [[Electric Stove|electric stove]].
+|}
