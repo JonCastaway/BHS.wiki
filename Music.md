@@ -1,5 +1,3 @@
-## Music in The Blockheads
-
 The Blockheads features a captivating and diverse soundtrack composed by Kevin MacLeod, with contributions from classical composers.
 
 | Track Name                                                   | Composer                | Performed by                 | Occurrence                                      | Source      |
