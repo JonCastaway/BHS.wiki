@@ -1,7 +1,7 @@
 **[Home](Home)**
 
 **Install**
-- [Android App](Android-App)
+- [Android App](Android--Joining-a-Server)
 - [IOS App](IOS)
 - [Linux Server](Installation)
 - [MacOS Server](Quick-Start-Guide)
