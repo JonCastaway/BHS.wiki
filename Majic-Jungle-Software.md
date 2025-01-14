@@ -1,5 +1,3 @@
-# Majic Jungle Software
-
 Majic Jungle Software is an independent game development studio founded and led by **David Frampton**, based in **Napier, Hawke's Bay, New Zealand**. The company focuses on creating interactive and creative gaming experiences with a particular passion for living, breathing worlds.
 
 ## History & Notable Projects
