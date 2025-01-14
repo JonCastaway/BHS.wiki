@@ -1,4 +1,4 @@
-# The [[Blockheads]]
+# The Blockheads
 
 *The [[Blockheads]]* is an engrossing 2.5D survival sandbox game that invites players on an epic voyage through a vast and ever-changing [[world]]. Developed by the creative minds at [[Majic Jungle Software]], a studio based in New Zealand, the game made its debut on [[iOS]] in 2013 and was later available on [[Android]] devices, although it was eventually removed from the Android store in 2021.
 
