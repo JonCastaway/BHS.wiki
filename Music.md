@@ -11,7 +11,7 @@ The Blockheads features a captivating and diverse soundtrack composed by Kevin M
 | [Divertissement - Pizzicato](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100647) | Léo Delibes             | Kevin MacLeod                | Daytime, during Spring                          | Incompetech |
 | [Prelude in C (BWV 846)](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100658) | Johann Sebastian Bach   | Kevin MacLeod                | Randomly*                                       | Incompetech |
 | [Ranz des Vaches](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100399) | Gioachino Rossini       | Kevin MacLeod                | Sunrise                                         | Incompetech |
-| [Tikopia](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500055) | Kevin MacLeod           | Kevin MacLeod                | When death bar is showing, close to death.      | Incompetech |
+| [Tikopia](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100827) | Kevin MacLeod           | Kevin MacLeod                | When death bar is showing, close to death.      | Incompetech |
 | [Symphony No. 9 in E Minor, From the New World, II. Largo](https://musopen.org/music/4942-symphony-no-9-in-e-minor-from-the-new-world-op-95/) | Antonín Dvořák          | Skidmore College Orchestra   | World creation, then randomly*                 | Musopen     |
 | [Peer Gynt Suite No. 1, Op. 46 - I. Morning](https://musopen.org/music/777-peer-gynt-suite-no-1-op-46/#recordings) | Edvard Grieg            | Musopen Symphony             | Unknown                                         | Musopen     |
 
