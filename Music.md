@@ -4,7 +4,7 @@ The Blockheads features a captivating and diverse soundtrack composed by Kevin M
 
 | Track Name                                                   | Composer                | Performed by                 | Occurrence                                      | Source      |
 |--------------------------------------------------------------|-------------------------|------------------------------|------------------------------------------------|-------------|
-| [In the Hall of the Mountain King](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500071) | Edvard Grieg            | Kevin MacLeod                | Menu                                            | Incompetech |
+| [In the Hall of the Mountain King](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200072) | Edvard Grieg            | Kevin MacLeod                | Menu                                            | Incompetech |
 | [Gymnopédie No. 1](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100787) | Erik Satie              | Kevin MacLeod                | Randomly*                                       | Incompetech |
 | [Dance of the Sugar Plum Fairy](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100270) | Pyotr Ilyich Tchaikovsky| Kevin MacLeod                | Nighttime, during heavy snow                    | Incompetech |
 | [Sneaky Snitch](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200077) | Kevin MacLeod           | Kevin MacLeod                | Nighttime                                       | Incompetech |
