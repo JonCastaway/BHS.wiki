@@ -1,14 +1,14 @@
-# The Blockheads
+# The [[Blockheads]]
 
-*The Blockheads* is an engrossing 2.5D survival sandbox game that invites players on an epic voyage through a vast and ever-changing world. Developed by the creative minds at Majic Jungle Software, a studio based in New Zealand, the game made its debut on iOS in 2013 and was later available on Android devices, although it was eventually removed from the Android store in 2021.
+*The [[Blockheads]]* is an engrossing 2.5D survival sandbox game that invites players on an epic voyage through a vast and ever-changing [[world]]. Developed by the creative minds at [[Majic Jungle Software]], a studio based in New Zealand, the game made its debut on [[iOS]] in 2013 and was later available on [[Android]] devices, although it was eventually removed from the Android store in 2021.
 
 ## Game Features
 
-In this expansive adventure, players are tasked with exploring, mining, crafting, and building in a procedurally generated universe that spans thousands of blocks. The game's meticulously detailed environments boast a full temperature and climate system, featuring seasons, an equator, and frozen poles, along with intricate cave systems, flowing water, deserts, and snowy mountain peaks.
+In this expansive adventure, players are tasked with [[exploring]], [[mining]], [[crafting]], and [[building]] in a procedurally generated universe that spans thousands of [[blocks]]. The game's meticulously detailed environments boast a full [[temperature]] and [[climate]] system, featuring [[seasons]], an [[equator]], and [[frozen]] poles, along with intricate [[cave]] systems, flowing [[water]], [[deserts]], and [[snow]]y [[mountain]] peaks.
 
 ### Gameplay Mechanics
 
-*The Blockheads* offers a variety of gameplay mechanics that add depth and complexity to the player's experience. From a day-night cycle, weather system, and temperature dynamics that affect the player's character, to the ability to gather resources, craft tools and items, and construct structures, the game provides a rich and immersive world to explore and conquer.
+*The [[Blockheads]]* offers a variety of gameplay mechanics that add depth and complexity to the player's experience. From a day-night cycle, weather system, and temperature dynamics that affect the player's character, to the ability to gather resources, craft tools and items, and construct structures, the game provides a rich and immersive world to explore and conquer.
 
 ### Multiplayer Mode
 
