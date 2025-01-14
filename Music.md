@@ -1,6 +1,6 @@
 ## Music in The Blockheads
 
-The Blockheads features a captivating and diverse soundtrack composed by Kevin MacLeod, with contributions from classical composers. Here is a detailed list of the music tracks and when they play in the game:
+The Blockheads features a captivating and diverse soundtrack composed by Kevin MacLeod, with contributions from classical composers.
 
 | Track Name                                                   | Composer                | Performed by                 | Occurrence                                      | Source      |
 |--------------------------------------------------------------|-------------------------|------------------------------|------------------------------------------------|-------------|
