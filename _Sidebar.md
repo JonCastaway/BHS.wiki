@@ -1,9 +1,10 @@
 **[Home](Home)**
 
-**Getting Started**
-- [Introduction](Introduction)
-- [Installation](Installation)
-- [Quick Start Guide](Quick-Start-Guide)
+**Install**
+- [Android App](Android)
+- [IOS App](IOS)
+- [Linux Server](Installation)
+- [MacOS Server](Quick-Start-Guide)
 
 **Server Setup**
 - [System Requirements](System-Requirements)
