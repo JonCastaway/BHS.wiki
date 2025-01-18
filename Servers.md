@@ -1,6 +1,6 @@
 # Blockhead Servers
 
-Welcome to the Blockhead Server List. Here you'll find the current status of our servers, last updated on **Saturday, the 18th day of January 2025 at 04:04:10**:
+Welcome to the Blockhead Server List. Here you'll find the current status of our servers:
 
 <table>
   <thead>
