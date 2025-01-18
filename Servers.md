@@ -1,21 +1,19 @@
-# Blockhead Servers
-
-Welcome to the Blockhead Server List. Here you'll find the current status of our servers:
+# Server List
 
 <table>
   <thead>
     <tr>
-      <th>SERVER NAME</th>
-      <th>SERVER ADDRESS/IP</th>
-      <th>SERVER PORT</th>
-      <th>WORLD SIZE</th>
+      <th>NAME</th>
+      <th>ADDRESS/IP</th>
+      <th>PORT</th>
+      <th>SIZE</th>
       <th>RULES</th>
       <th>STATUS</th>
-      <th>PING TIME</th>
+      <th>PING</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td>The Black Swan</td><td>theblackswan.devon.social</td><td>5151</td><td>x1</td><td>Survival</td><td>🔴 Offline</td><td>N/A</td></tr><tr><td>The Green Swan</td><td>thegreenswan.devon.social</td><td>5151</td><td>x4</td><td>Expert</td><td>🔴 Offline</td><td>N/A</td></tr><tr><td>The Grey Swan</td><td>thegreyswan.devon.social</td><td>5151</td><td>x16</td><td>Survival</td><td>🔴 Offline</td><td>N/A</td></tr>
+    <tr><td>The Black Swan</td><td>theblackswan.devon.social</td><td>15151</td><td>x1</td><td>Survival</td><td>🔴 Offline</td><td>N/A</td></tr><tr><td>The Green Swan</td><td>thegreenswan.devon.social</td><td>15151</td><td>x4</td><td>Expert</td><td>🔴 Offline</td><td>N/A</td></tr><tr><td>The Grey Swan</td><td>thegreyswan.devon.social</td><td>15151</td><td>x16</td><td>Survival</td><td>🔴 Offline</td><td>N/A</td></tr>
   </tbody>
 </table>
 
