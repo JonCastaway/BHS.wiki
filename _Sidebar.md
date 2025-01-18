@@ -1,1 +1,1 @@
-Active [[Server}} Status
+Blockhead Server List
