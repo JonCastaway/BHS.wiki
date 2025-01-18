@@ -9,10 +9,10 @@
       <th>SIZE</th>
       <th>RULES</th>
       <th>STATUS</th>
-      <th>PING</th>
+      <th>COUNTRY</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td>The Black Swan</td><td>theblackswan.devon.social</td><td>15151</td><td>x1</td><td>Survival</td><td>🟢 Online</td><td>N/A</td></tr><tr><td>The Green Swan</td><td>thegreenswan.devon.social</td><td>15151</td><td>x4</td><td>Expert</td><td>🔴 Offline</td><td>N/A</td></tr><tr><td>The Grey Swan</td><td>thegreyswan.devon.social</td><td>15151</td><td>x16</td><td>Survival</td><td>🔴 Offline</td><td>N/A</td></tr>
+    <tr><td>The Black Swan</td><td>theblackswan.devon.social</td><td>15151</td><td>x1</td><td>Survival</td><td>🔴 Offline</td><td> Unknown</td></tr><tr><td>The Green Swan</td><td>thegreenswan.devon.social</td><td>15151</td><td>x4</td><td>Expert</td><td>🔴 Offline</td><td> Unknown</td></tr><tr><td>The Grey Swan</td><td>thegreyswan.devon.social</td><td>15151</td><td>x16</td><td>Survival</td><td>🔴 Offline</td><td> Unknown</td></tr>
   </tbody>
 </table>
