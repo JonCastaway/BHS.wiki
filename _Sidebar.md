@@ -1,3 +1,5 @@
-[Home](Home)
+[Home](Home)  
+
 ---
-[Blockhead Server List](Servers)
+
+<p style="font-size:16px;">[Blockhead Server List](Servers)</p>
