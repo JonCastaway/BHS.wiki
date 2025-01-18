@@ -1,2 +1,2 @@
 ## [Wiki Home](Home)
-### [Blockhead Server List](Servers)
+### [Blockhead Server Status](Servers)
