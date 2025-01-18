@@ -1,2 +1,3 @@
-[Home](Home)  
+[Home](Home)
+---
 [Blockhead Server List](Servers)
