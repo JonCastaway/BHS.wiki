@@ -49,7 +49,7 @@ Welcome to the Blockhead Server List. Here you'll find the current status of our
     document.getElementById('toggle-sort').innerText = sortOrder === 'asc' ? 'Switch to Z-A' : 'Switch to A-Z';
   }
 
-  const lastUpdatedUTC = "Saturday, the 18th day of January 2025 at 03:56:16 UTC";
+  const lastUpdatedUTC = "Saturday, the 18th day of January 2025 at 04:00:05 UTC";
   const lastUpdatedDate = new Date(lastUpdatedUTC + ' UTC');
   document.getElementById('last-updated').innerText = lastUpdatedDate.toLocaleString();
 </script>
