@@ -2,4 +2,4 @@
 
 ---
 
-<p style="font-size:16px;">[Blockhead Server List](Servers)</p>
+##[Blockhead Server List](Servers)</p>
