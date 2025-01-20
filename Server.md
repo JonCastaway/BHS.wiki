@@ -47,5 +47,8 @@ When run without options, the most recent [[world]] will be loaded.
 * **`--expert-mode` (-e)**:
   (optional) used when creating a [[world]] to select [[expert mode]].
 
+* **`--no-exit`**:
+prevents the [[server]] from shutting down when the last [[player]] leaves. This means that [[chat]] doesn't clear every time the last [[player]] leaves.
+
 * **`--help` (-h)**:
   display this help text.
