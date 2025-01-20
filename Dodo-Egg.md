@@ -19,8 +19,8 @@ Dodo eggs have several practical uses in *The Blockheads*:
 
 ## [[Farming]] Dodo Eggs
 To successfully [[farm]] dodo eggs:
-1. [[**Build]] a [[Pen**]]: Construct a secure pen to keep dodo birds from wandering off.
-2. [[**Breed]] Dodos**: Place dodo birds inside the pen, ensuring they have enough [[food]].
+1. **[[Build]] a [[Pen]]**: Construct a secure pen to keep dodo birds from wandering off.
+2. **[[Breed]] Dodos**: Place dodo birds inside the pen, ensuring they have enough [[food]].
 3. **Collect Eggs**: Regularly check for newly laid dodo eggs and collect them for future use or consumption.
 
 ## Trivia
