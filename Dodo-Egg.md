@@ -1,4 +1,4 @@
-**Name**: [[Dodo]] [[Egg]]  
+**Name**: Dodo Egg
 **Type**: [[Food]]  
 **Obtained From**: Dodo [[Birds]]  
 **Uses**: [[Hatching]] [[Dodos]], [[Eating]], [[Trading]]
