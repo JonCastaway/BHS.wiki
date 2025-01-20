@@ -16,8 +16,10 @@ One of the primary reasons to keep [[dodos]] is their ability to lay [[eggs]]. H
 
 ### ~~[[Egg]]-Laying Potential~~
 * ~~**Lifespan**: [[Dodos]] have an average lifespan of approximately 10 in-game [[days]].~~
-* ~~**[[Egg]] Count**: During their lifespan, a single [[dodo]] can lay around 4-5 [[eggs]], depending on various factors like [[environment]] and care.~~ It appears that egg laying is random; however, further testing is required to try and ascertain an average.
+* ~~**[[Egg]] Count**: During their lifespan, a single [[dodo]] can lay around 4-5 [[eggs]], depending on various factors like [[environment]] and care.~~
 * ~~**[[Egg]] Frequency**: [[Dodos]] typically lay [[eggs]] every 2 in-game [[days]].~~
+
+It appears that egg laying is random; however, further testing is required to try and ascertain an average.
 
 ### Factors Affecting [[Egg]] [[Production]]
 * **Feeding**: [[Dodos]] need to be fed [[apples]] regularly. Ensuring they have a steady supply of [[apples]] will increase their [[egg]] [[production]] rate.
