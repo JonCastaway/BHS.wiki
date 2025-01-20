@@ -1,0 +1,34 @@
+{{Infobox item
+| name        = Dodo Egg
+| image       = Dodo Egg.png
+| type        = Food
+| obtainedfrom = Dodo Birds
+| uses        = Hatching Dodos, Eating, Trading
+}}
+
+== Overview ==
+The **Dodo Egg** is a versatile item in ''The Blockheads''. It can be acquired by players through various means and has multiple uses within the game.
+
+== Acquisition ==
+Dodo eggs are primarily obtained from adult dodo birds. Players can find these birds in the wild or raise them on their farms. Once a dodo bird leads her nest, she may leave a dodo egg behind. These eggs appear as small, oval items with a distinctive speckled pattern.
+
+== Uses ==
+Dodo eggs can serve several purposes in ''The Blockheads'':
+* **Hatching Dodos**: Players can incubate dodo eggs to hatch new dodo birds. This is particularly useful for creating a sustainable source of dodos.
+* **Eating**: Dodo eggs are edible and provide a source of food for blockheads. Consuming them replenishes hunger.
+* **Trading**: Dodo eggs can be traded with other players or utilized as a bargaining chip during in-game transactions.
+
+== Farming Dodo Eggs ==
+To set up a successful dodo farm:
+1. **Building a Pen**: Construct a secure pen to keep your dodo birds. This prevents them from wandering off and getting lost.
+2. **Breeding Dodos**: Place dodo birds inside the pen with adequate space and ensure they have food.
+3. **Collecting Eggs**: Regularly check the pen for newly laid dodo eggs and collect them for future use or consumption.
+
+== Trivia ==
+* **Dodo Extinction**: The inclusion of dodo birds and their eggs in the game is a playful nod to the real-world extinction of dodo birds.
+* **Egg Variants**: Players may encounter special variants of dodo eggs, each with unique attributes and appearances.
+
+== See Also ==
+* [[Dodo Bird]]
+* [[Farming]]
+* [[Food]]
