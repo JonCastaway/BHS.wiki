@@ -7,26 +7,26 @@
 }}
 
 == Overview ==
-The **Dodo Egg** is a versatile item in ''The Blockheads''. It can be acquired by players through various means and has multiple uses within the game.
+The **Dodo Egg** is a multifunctional item in ''The Blockheads''. Players acquire these eggs through various methods, and they serve multiple purposes within the game.
 
 == Acquisition ==
-Dodo eggs are primarily obtained from adult dodo birds. Players can find these birds in the wild or raise them on their farms. Once a dodo bird leads her nest, she may leave a dodo egg behind. These eggs appear as small, oval items with a distinctive speckled pattern.
+Dodo eggs are primarily acquired from adult dodo birds. Players can find dodos in the wild or raise them on their farms. When a dodo bird leaves its nest, it may leave behind a dodo egg. These eggs are small, oval, and speckled.
 
 == Uses ==
-Dodo eggs can serve several purposes in ''The Blockheads'':
-* **Hatching Dodos**: Players can incubate dodo eggs to hatch new dodo birds. This is particularly useful for creating a sustainable source of dodos.
-* **Eating**: Dodo eggs are edible and provide a source of food for blockheads. Consuming them replenishes hunger.
-* **Trading**: Dodo eggs can be traded with other players or utilized as a bargaining chip during in-game transactions.
+Dodo eggs have several practical uses in ''The Blockheads'':
+* **Hatching Dodos**: Incubate dodo eggs to hatch new dodo birds, ensuring a steady supply.
+* **Eating**: Dodo eggs are edible and provide nutrition, replenishing players' hunger.
+* **Trading**: Dodo eggs can be traded with other players or used as a bargaining chip.
 
 == Farming Dodo Eggs ==
-To set up a successful dodo farm:
-1. **Building a Pen**: Construct a secure pen to keep your dodo birds. This prevents them from wandering off and getting lost.
-2. **Breeding Dodos**: Place dodo birds inside the pen with adequate space and ensure they have food.
-3. **Collecting Eggs**: Regularly check the pen for newly laid dodo eggs and collect them for future use or consumption.
+To successfully farm dodo eggs:
+1. **Build a Pen**: Construct a secure pen to keep dodo birds from wandering off.
+2. **Breed Dodos**: Place dodo birds inside the pen, ensuring they have enough food.
+3. **Collect Eggs**: Regularly check for newly laid dodo eggs and collect them for future use or consumption.
 
 == Trivia ==
-* **Dodo Extinction**: The inclusion of dodo birds and their eggs in the game is a playful nod to the real-world extinction of dodo birds.
-* **Egg Variants**: Players may encounter special variants of dodo eggs, each with unique attributes and appearances.
+* **Dodo Extinction**: The inclusion of dodo birds and their eggs in the game humorously nods to the real-world extinction of dodos.
+* **Egg Variants**: Players may find special variants of dodo eggs, each with unique characteristics.
 
 == See Also ==
 * [[Dodo Bird]]
