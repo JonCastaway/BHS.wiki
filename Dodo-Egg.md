@@ -26,8 +26,3 @@ To successfully [[farm]] [[dodo eggs]]:
 ## Trivia
 * **[[Dodo]] Extinction**: The inclusion of [[dodo birds]] and their [[eggs]] in the [[game]] humorously nods to the real-world extinction of [[dodos]].
 * **[[Egg]] Variants**: [[Players]] may find special variants of [[dodo eggs]], each with unique characteristics.
-
-## See Also
-* [Dodo Bird](#)
-* [Farming](#)
-* [Food](#)
