@@ -1,4 +1,4 @@
-### Usage: blockheads_server [options] i.e `blockheads_server_1.71 --list` or `blockheads_server_1.71 -l`
+Usage: blockheads_server [options] i.e `blockheads_server_1.71 --list` or `blockheads_server_1.71 -l`
 
 **Version**: 1.7.1
 
