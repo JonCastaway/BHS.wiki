@@ -14,10 +14,10 @@ The **[[Dodo]]** is a friendly, flightless [[bird]] in *[[The Blockheads]]*. [[P
 ## [[Egg]] [[Production]]
 One of the primary reasons to keep [[dodos]] is their ability to lay [[eggs]]. Here’s a breakdown of their [[egg]]-laying potential:
 
-### [[Egg]]-Laying Potential
-* **Lifespan**: [[Dodos]] have an average lifespan of approximately 10 in-game [[days]].
-* **[[Egg]] Count**: ~~During their lifespan, a single [[dodo]] can lay around 4-5 [[eggs]], depending on various factors like [[environment]] and care.~~ It appears egg-laying is random; however, testing is required to try and ascertain an average if possible.
-* **[[Egg]] Frequency**: ~~[[Dodos]] typically lay [[eggs]] every 2 in-game [[days]].~~
+### ~~[[Egg]]-Laying Potential~~
+* ~~**Lifespan**: [[Dodos]] have an average lifespan of approximately 10 in-game [[days]].~~
+* ~~**[[Egg]] Count**: During their lifespan, a single [[dodo]] can lay around 4-5 [[eggs]], depending on various factors like [[environment]] and care.~~ It appears that egg laying is random; however, further testing is required to try and ascertain an average.
+* ~~**[[Egg]] Frequency**: [[Dodos]] typically lay [[eggs]] every 2 in-game [[days]].~~
 
 ### Factors Affecting [[Egg]] [[Production]]
 * **Feeding**: [[Dodos]] need to be fed [[apples]] regularly. Ensuring they have a steady supply of [[apples]] will increase their [[egg]] [[production]] rate.
