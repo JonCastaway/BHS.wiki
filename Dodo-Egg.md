@@ -1,5 +1,3 @@
-### Dodo Egg
-
 **Name**: Dodo Egg  
 **Type**: Food  
 **Obtained From**: Dodo Birds  
