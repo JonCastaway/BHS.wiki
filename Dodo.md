@@ -32,7 +32,7 @@ One of the primary reasons to keep [[dodos]] is their ability to lay [[eggs]]. H
 * **[[Farming]]**: [[Dodos]] can be [[bred]] and [[farmed]] for a renewable [[food]] supply.
 
 ## Trivia
-* **Real-World Extinction**: The inclusion of [[dodos]] in the [[game]] pays homage to their real-world counterparts, which went extinct in the 17th [[century]].
+* **Real-World Extinction**: The inclusion of [[dodos]] in the [[game]] pays homage to their real-world counterparts, which went extinct in the 17th century.
 * **Colour Variants**: [[Dodos]] come in various colours and patterns, making them visually appealing additions to any [[farm]] or [[habitat]].
 
 ## See Also
