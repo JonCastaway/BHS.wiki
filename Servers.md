@@ -1,6 +1,4 @@
 # Server List
-
-<H1>Currently in test, all shown as offline even if they are online<H1>
 <table>
     <thead>
         <tr><th>NAME</th><th>ADDRESS/IP</th><th>PORT</th><th>SIZE</th><th>RULES</th><th>STATUS</th><th>COUNTRY</th><th>UPTIME</th></tr>
